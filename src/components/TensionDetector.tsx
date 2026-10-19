@@ -321,7 +321,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     phase === 'smileCapture';
 
   return (
-    <div className="stress-analyzer hall-scene">
+    <div className={`stress-analyzer hall-scene${measuring ? ' is-measuring' : ''}`}>
       <MemoryOrbs paused={measuring} />
       <div className="container">
         <header className="page-header">

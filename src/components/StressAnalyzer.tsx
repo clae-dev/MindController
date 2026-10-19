@@ -316,9 +316,11 @@ export default function StressAnalyzer() {
     );
   }
 
+  const measuring = status === 'detecting' || status === 'analyzing';
+
   return (
-    <div className="stress-analyzer hall-scene">
-      <MemoryOrbs paused={status === 'detecting' || status === 'analyzing'} />
+    <div className={`stress-analyzer hall-scene${measuring ? ' is-measuring' : ''}`}>
+      <MemoryOrbs paused={measuring} />
       <div className="container">
         <header className="page-header">
           <span className="badge">
@@ -396,7 +398,7 @@ export default function StressAnalyzer() {
           </div>
         )}
 
-        {(status === 'detecting' || status === 'analyzing') && (
+        {measuring && (
           <div className="card analyzing-state">
             <div className="video-frame">
               <video

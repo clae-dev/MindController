@@ -157,6 +157,12 @@ button {
   animation: hall-breathe 9s ease-in-out infinite alternate;
 }
 
+/* 측정 중엔 빛줄기를 멈춘다 — 위에 겹친 유리 카드(backdrop-filter)가 매 프레임
+   배경을 다시 블러하지 않도록. none 대신 paused라 멈출 때 밝기가 튀지 않는다 */
+.hall-scene.is-measuring::before {
+  animation-play-state: paused;
+}
+
 @keyframes hall-breathe {
   from {
     opacity: 0.55;
