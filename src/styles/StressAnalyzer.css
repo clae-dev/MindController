@@ -584,14 +584,18 @@
   overflow: hidden;
 }
 
+/* 트랙 높이 그대로 두고 아래로 밀어 숨겼다가 transform으로 끌어올린다 —
+   10fps 갱신마다 height를 바꾸면 레이아웃·페인트가 돌지만 transform은 합성만 한다.
+   트랙이 둥글게 잘라내므로 윗끝 모양은 height 방식과 같다 */
 .lever-fill {
   display: block;
   width: 100%;
-  height: 0%;
+  height: 100%;
   border-radius: 9px;
   background: var(--glow);
   box-shadow: 0 0 12px -1px var(--glow);
-  transition: height 0.18s linear;
+  transform: translateY(100%);
+  transition: transform 0.18s linear;
 }
 
 .lever-name {

@@ -43,7 +43,7 @@ const EmotionConsole = forwardRef<EmotionConsoleHandle>(function EmotionConsole(
         ORDER.forEach((key, i) => {
           const value = Math.max(0, Math.min(100, scores[key]));
           const fill = fills.current[i];
-          if (fill) fill.style.height = `${value}%`;
+          if (fill) fill.style.transform = `translateY(${100 - value}%)`;
           if (value > best) {
             best = value;
             bestIndex = i;

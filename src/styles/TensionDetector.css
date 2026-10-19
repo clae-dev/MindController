@@ -118,11 +118,23 @@
   overflow: hidden;
 }
 
+/* 트랙 너비 그대로 두고 왼쪽으로 밀었다가 transform으로 꺼낸다 (width 변경의
+   레이아웃·페인트 회피). 막대는 둥근 끝을 잘라내는 틀만 맡고, 색은 안쪽 레이어가
+   반대로 같은 만큼 밀려 트랙에 고정된다 → 끝 색이 현재 긴장 구간을 뜻한다 */
 .tension-fill {
   position: relative;
   overflow: hidden;
+  width: 100%;
   height: 100%;
   border-radius: 999px;
+  box-shadow: 0 0 14px -2px rgba(255, 199, 44, 0.65);
+  transform: translateX(-100%);
+  transition: transform 0.18s linear, box-shadow 0.3s ease;
+}
+
+.tension-fill-color {
+  position: absolute;
+  inset: 0;
   background: linear-gradient(
     to right,
     var(--sage),
@@ -130,8 +142,8 @@
     var(--anxiety) 72%,
     var(--anger)
   );
-  box-shadow: 0 0 14px -2px rgba(255, 199, 44, 0.65);
-  transition: width 0.18s linear, box-shadow 0.3s ease;
+  transform: translateX(100%);
+  transition: transform 0.18s linear; /* 바깥 막대와 같은 곡선이라 색이 제자리에 머문다 */
 }
 
 /* 버럭 경광등 — 긴장도 66 이상일 때만 위쪽에서 붉게 번진다 */

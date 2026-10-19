@@ -546,7 +546,12 @@ function GaugeView({ tension, confidence }: { tension: number; confidence: numbe
         <span>긴장</span>
       </div>
       <div className="tension-track">
-        <div className="tension-fill" style={{ width: `${tension}%` }} />
+        <div className="tension-fill" style={{ transform: `translateX(${tension - 100}%)` }}>
+          <span
+            className="tension-fill-color"
+            style={{ transform: `translateX(${100 - tension}%)` }}
+          />
+        </div>
       </div>
       <div className="tension-readout">
         <EmotionCharacter emotion={info.character} size={34} orb />
