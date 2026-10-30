@@ -17,26 +17,26 @@ export type CharacterKey =
 
 /** EmotionScores의 키 → 캐릭터 */
 export const EMOTION_CHARACTER: Record<string, CharacterKey> = {
-  happy: 'joy',
-  sad: 'sadness',
-  angry: 'anger',
-  disgusted: 'disgust',
-  surprised: 'fear',
-  fearful: 'anxiety',
-  neutral: 'ennui',
+  happy: "joy",
+  sad: "sadness",
+  angry: "anger",
+  disgusted: "disgust",
+  surprised: "fear",
+  fearful: "anxiety",
+  neutral: "ennui",
 };
 
 /** 캐릭터별 발광색 — 구슬 글로우와 게이지에 함께 쓴다 */
 export const CHARACTER_GLOW: Record<CharacterKey, string> = {
-  joy: 'var(--joy)',
-  sadness: 'var(--sad)',
-  anger: 'var(--anger)',
-  disgust: 'var(--disgust)',
-  fear: 'var(--fear)',
-  anxiety: 'var(--anxiety)',
-  ennui: 'var(--ennui)',
-  envy: '#2fb6a8',
-  embarrassment: '#e87ba8',
+  joy: "var(--joy)",
+  sadness: "var(--sad)",
+  anger: "var(--anger)",
+  disgust: "var(--disgust)",
+  fear: "var(--fear)",
+  anxiety: "var(--anxiety)",
+  ennui: "var(--ennui)",
+  envy: "#2fb6a8",
+  embarrassment: "#e87ba8",
 };
 
 /** 캐릭터 한글 이름 (화면 문구용) */
