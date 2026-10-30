@@ -21,7 +21,7 @@ interface AnimatedEmojiProps {
 
 // 이모지 문자열 → Noto Animated Emoji URL 코드포인트 (fe0f 포함, '_' 연결)
 const toCodepoint = (emoji: string) =>
-  [...emoji].map((ch) => ch.codePointAt(0)!.toString(16)).join('_');
+  [...emoji].map((ch) => ch.codePointAt(0)!.toString(16)).join("_");
 
 // 같은 이모지를 여러 곳에서 써도 JSON은 한 번만 다운로드
 const lottieDataCache = new Map<string, Promise<unknown>>();
@@ -41,8 +41,8 @@ const loadLottieData = (url: string): Promise<unknown> => {
 };
 
 const prefersReducedMotion = () =>
-  typeof window !== 'undefined' &&
-  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  typeof window !== "undefined" &&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // 정지 모드: TV 모드(저사양)이거나 시스템이 모션 축소를 원하면 첫 프레임만 그리고 재생하지 않는다.
 // 텍스트 이모지 폴백 대신 Lottie 첫 프레임을 쓰는 이유는 TV 브라우저에 컬러 이모지 폰트가 없을 수 있어서.
