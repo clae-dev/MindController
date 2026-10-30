@@ -190,7 +190,7 @@ export default function AnimatedEmoji({
       ref={containerRef}
       role="img"
       aria-label={label ?? emoji}
-      style={{ display: 'inline-flex', width: size, height: size }}
+      style={{ display: "inline-flex", width: size, height: size }}
     />
   );
 }
