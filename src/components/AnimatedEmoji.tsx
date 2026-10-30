@@ -46,7 +46,7 @@ const prefersReducedMotion = () =>
 
 // 정지 모드: TV 모드(저사양)이거나 시스템이 모션 축소를 원하면 첫 프레임만 그리고 재생하지 않는다.
 // 텍스트 이모지 폴백 대신 Lottie 첫 프레임을 쓰는 이유는 TV 브라우저에 컬러 이모지 폰트가 없을 수 있어서.
-const isStill = () => perfProfile.lottie === 'still' || prefersReducedMotion();
+const isStill = () => perfProfile.lottie === "still" || prefersReducedMotion();
 
 // 이 크기 이하(배지·칩 안의 작은 이모지)는 움직임이 눈에 띄지 않으므로 정지 프레임으로 그린다
 const STILL_MAX_SIZE = 18;
@@ -133,7 +133,7 @@ export default function AnimatedEmoji({
         if (cancelled || !containerRef.current) return;
         const anim = lottie.loadAnimation({
           container: containerRef.current,
-          renderer: 'canvas',
+          renderer: "canvas",
           loop: true,
           autoplay: false, // 재생은 공유 틱커가 담당
           animationData: data,
