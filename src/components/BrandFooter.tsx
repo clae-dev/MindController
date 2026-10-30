@@ -25,8 +25,8 @@ export default function BrandFooter() {
           decoding="async"
         />
       </div>
-      <p className="brand-caption">  
-        <strong>성빈센트청소년회</strong> · 한국사회공헌협회 청년챔프단{' '}
+      <p className="brand-caption">
+        <strong>성빈센트청소년회</strong> · 한국사회공헌협회 청년챔프단{" "}
         <strong>Butterfly</strong>가 함께합니다
       </p>
     </footer>
