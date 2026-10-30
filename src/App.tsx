@@ -1,7 +1,7 @@
-import StressAnalyzer from './components/StressAnalyzer'
-import PerfHud from './components/PerfHud'
-import { perfProfile } from './utils/tvMode'
-import './App.css'
+import StressAnalyzer from "./components/StressAnalyzer";
+import PerfHud from "./components/PerfHud";
+import { perfProfile } from "./utils/tvMode";
+import "./App.css";
 
 function App() {
   return (
@@ -10,7 +10,7 @@ function App() {
       {perfProfile.debug && <PerfHud />}
       <StressAnalyzer />
     </>
-  )
+  );
 }
 
 export default App
