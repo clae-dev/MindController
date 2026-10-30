@@ -41,21 +41,21 @@ export const CHARACTER_GLOW: Record<CharacterKey, string> = {
 
 /** 캐릭터 한글 이름 (화면 문구용) */
 export const CHARACTER_NAME: Record<CharacterKey, string> = {
-  joy: '기쁨',
-  sadness: '슬픔',
-  anger: '버럭',
-  disgust: '까칠',
-  fear: '소심',
-  anxiety: '불안',
-  ennui: '평온',
-  envy: '부럽',
-  embarrassment: '당황',
+  joy: "기쁨",
+  sadness: "슬픔",
+  anger: "버럭",
+  disgust: "까칠",
+  fear: "소심",
+  anxiety: "불안",
+  ennui: "평온",
+  envy: "부럽",
+  embarrassment: "당황",
 };
 
 /** 감정 키로 바로 발광색을 얻는다 (분포 바 등에서 사용) */
 export const emotionGlow = (emotion: string): string => {
   const key = EMOTION_CHARACTER[emotion];
-  return key ? CHARACTER_GLOW[key] : 'var(--ink-faint)';
+  return key ? CHARACTER_GLOW[key] : "var(--ink-faint)";
 };
 
 interface EmotionCharacterProps {
