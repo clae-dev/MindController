@@ -1,19 +1,19 @@
-import type { CSSProperties } from 'react';
+import type { CSSProperties } from "react";
 
 /**
  * 앱의 감정 7종 ↔ 감정 캐릭터.
  * 원본 이미지를 원형으로 잘라 알파를 넣어둬서, 그대로 두면 기억 구슬이 된다.
  */
 export type CharacterKey =
-  | 'joy'
-  | 'sadness'
-  | 'anger'
-  | 'disgust'
-  | 'fear'
-  | 'anxiety'
-  | 'ennui'
-  | 'envy'
-  | 'embarrassment';
+  | "joy"
+  | "sadness"
+  | "anger"
+  | "disgust"
+  | "fear"
+  | "anxiety"
+  | "ennui"
+  | "envy"
+  | "embarrassment";
 
 /** EmotionScores의 키 → 캐릭터 */
 export const EMOTION_CHARACTER: Record<string, CharacterKey> = {
