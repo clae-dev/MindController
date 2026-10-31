@@ -94,9 +94,14 @@ export default function EmotionCharacter({
 
   return (
     <span
-      className={`emotion-character${orb ? ' is-orb' : ''}${className ? ` ${className}` : ''}`}
-      style={{ width: size, height: size, ['--glow' as string]: glow, ...style }}
-      role={label ? 'img' : undefined}
+      className={`emotion-character${orb ? " is-orb" : ""}${className ? ` ${className}` : ""}`}
+      style={{
+        width: size,
+        height: size,
+        ["--glow" as string]: glow,
+        ...style,
+      }}
+      role={label ? "img" : undefined}
       aria-label={label}
       aria-hidden={label ? undefined : true}
     >
