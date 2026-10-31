@@ -1,10 +1,10 @@
-import { forwardRef, useImperativeHandle, useRef } from 'react';
-import type { EmotionScores } from '../types/index';
+import { forwardRef, useImperativeHandle, useRef } from "react";
+import type { EmotionScores } from "../types/index";
 import EmotionCharacter, {
   EMOTION_CHARACTER,
   CHARACTER_GLOW,
   CHARACTER_NAME,
-} from './EmotionCharacter';
+} from "./EmotionCharacter";
 
 const ORDER: Array<keyof EmotionScores> = [
   'happy',
