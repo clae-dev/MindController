@@ -85,10 +85,10 @@ export default function EmotionCharacter({
   style,
 }: EmotionCharacterProps) {
   const key = resolve(emotion);
-  const glow = CHARACTER_GLOW[key] ?? 'var(--ink-faint)';
+  const glow = CHARACTER_GLOW[key] ?? "var(--ink-faint)";
   // -lg 원본은 기쁨·버럭만 준비돼 있다
   const src =
-    large && (key === 'joy' || key === 'anger')
+    large && (key === "joy" || key === "anger")
       ? `/characters/${key}-lg.webp`
       : `/characters/${key}.webp`;
 
