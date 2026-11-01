@@ -7,13 +7,13 @@ import EmotionCharacter, {
 } from "./EmotionCharacter";
 
 const ORDER: Array<keyof EmotionScores> = [
-  'happy',
-  'sad',
-  'angry',
-  'disgusted',
-  'surprised',
-  'fearful',
-  'neutral',
+  "happy",
+  "sad",
+  "angry",
+  "disgusted",
+  "surprised",
+  "fearful",
+  "neutral",
 ];
 
 export interface EmotionConsoleHandle {
@@ -25,13 +25,11 @@ export interface EmotionConsoleHandle {
  * 측정 중 10fps로 들어오는 점수를 DOM에 직접 반영한다. 부모(StressAnalyzer)를
  * 리렌더하지 않도록 TensionDetector의 LiveGauge와 같은 imperative 핸들 패턴을 쓴다.
  */
-const EmotionConsole = forwardRef<EmotionConsoleHandle>(function EmotionConsole(
-  _props,
-  ref
-) {
-  const fills = useRef<Array<HTMLSpanElement | null>>([]);
-  const levers = useRef<Array<HTMLDivElement | null>>([]);
-  const dominant = useRef<number>(0);
+const EmotionConsole = forwardRef<EmotionConsoleHandle>(
+  function EmotionConsole(_props, ref) {
+    const fills = useRef<Array<HTMLSpanElement | null>>([]);
+    const levers = useRef<Array<HTMLDivElement | null>>([]);
+    const dominant = useRef<number>(0);
 
   useImperativeHandle(
     ref,
