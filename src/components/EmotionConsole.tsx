@@ -38,62 +38,63 @@ const EmotionConsole = forwardRef<EmotionConsoleHandle>(
           let best = -1;
           let bestIndex = 0;
 
-        ORDER.forEach((key, i) => {
-          const value = Math.max(0, Math.min(100, scores[key]));
-          const fill = fills.current[i];
-          if (fill) fill.style.transform = `translateY(${100 - value}%)`;
-          if (value > best) {
-            best = value;
-            bestIndex = i;
+          ORDER.forEach((key, i) => {
+            const value = Math.max(0, Math.min(100, scores[key]));
+            const fill = fills.current[i];
+            if (fill) fill.style.transform = `translateY(${100 - value}%)`;
+            if (value > best) {
+              best = value;
+              bestIndex = i;
+            }
+          });
+
+          // 우세 감정이 바뀔 때만 클래스를 갈아끼운다 (매 틱 DOM 변경 최소화)
+          if (bestIndex !== dominant.current) {
+            levers.current[dominant.current]?.classList.remove("is-on");
+            levers.current[bestIndex]?.classList.add("is-on");
+            dominant.current = bestIndex;
           }
-        });
+        },
+      }),
+      [],
+    );
 
-        // 우세 감정이 바뀔 때만 클래스를 갈아끼운다 (매 틱 DOM 변경 최소화)
-        if (bestIndex !== dominant.current) {
-          levers.current[dominant.current]?.classList.remove('is-on');
-          levers.current[bestIndex]?.classList.add('is-on');
-          dominant.current = bestIndex;
-        }
-      },
-    }),
-    []
-  );
-
-  return (
-    <div className="emotion-console">
-      <p className="console-title">감정 콘솔</p>
-      <div className="console-levers">
-        {ORDER.map((key, i) => {
-          const character = EMOTION_CHARACTER[key];
-          return (
-            <div
-              key={key}
-              className={`lever${i === 0 ? ' is-on' : ''}`}
-              ref={(el) => {
-                levers.current[i] = el;
-              }}
-              style={{ ['--glow' as string]: CHARACTER_GLOW[character] }}
-            >
-              <EmotionCharacter
-                emotion={key}
-                size={30}
-                className="lever-face"
-              />
-              <span className="lever-track">
-                <span
-                  className="lever-fill"
-                  ref={(el) => {
-                    fills.current[i] = el;
-                  }}
+    return (
+      <div className="emotion-console">
+        <p className="console-title">감정 콘솔</p>
+        <div className="console-levers">
+          {ORDER.map((key, i) => {
+            const character = EMOTION_CHARACTER[key];
+            return (
+              <div
+                key={key}
+                className={`lever${i === 0 ? " is-on" : ""}`}
+                ref={(el) => {
+                  levers.current[i] = el;
+                }}
+                style={{ ["--glow" as string]: CHARACTER_GLOW[character] }}
+              >
+                <EmotionCharacter
+                  emotion={key}
+                  size={30}
+                  className="lever-face"
                 />
-              </span>
-              <span className="lever-name">{CHARACTER_NAME[character]}</span>
-            </div>
-          );
-        })}
+                <span className="lever-track">
+                  <span
+                    className="lever-fill"
+                    ref={(el) => {
+                      fills.current[i] = el;
+                    }}
+                  />
+                </span>
+                <span className="lever-name">{CHARACTER_NAME[character]}</span>
+              </div>
+            );
+          })}
+        </div>
       </div>
-    </div>
-  );
-});
+    );
+  },
+);
 
 export default EmotionConsole;
