@@ -1,7 +1,7 @@
-import { memo } from 'react';
-import type { CSSProperties } from 'react';
-import EmotionCharacter, { CHARACTER_GLOW } from './EmotionCharacter';
-import type { CharacterKey } from './EmotionCharacter';
+import { memo } from "react";
+import type { CSSProperties } from "react";
+import EmotionCharacter, { CHARACTER_GLOW } from "./EmotionCharacter";
+import type { CharacterKey } from "./EmotionCharacter";
 
 interface OrbItem {
   key: CharacterKey;
@@ -17,10 +17,36 @@ interface OrbItem {
 // 네트워크 요청이 사실상 없다(이전 Lottie 방식과 달리 원격 fetch 없음).
 const ITEMS: OrbItem[] = [
   // 위쪽
-  { key: 'joy', size: 54, style: { top: '7%', right: '8%' }, delay: '0s', duration: '5.5s' },
-  { key: 'sadness', size: 42, style: { top: '13%', left: '8%' }, delay: '0.7s', duration: '4.4s' },
-  { key: 'envy', size: 34, style: { top: '9%', left: '23%' }, delay: '1.5s', duration: '5s', hideOnMobile: true },
-  { key: 'fear', size: 32, style: { top: '20%', right: '20%' }, delay: '2.1s', duration: '4.2s', hideOnMobile: true },
+  {
+    key: "joy",
+    size: 54,
+    style: { top: "7%", right: "8%" },
+    delay: "0s",
+    duration: "5.5s",
+  },
+  {
+    key: "sadness",
+    size: 42,
+    style: { top: "13%", left: "8%" },
+    delay: "0.7s",
+    duration: "4.4s",
+  },
+  {
+    key: "envy",
+    size: 34,
+    style: { top: "9%", left: "23%" },
+    delay: "1.5s",
+    duration: "5s",
+    hideOnMobile: true,
+  },
+  {
+    key: "fear",
+    size: 32,
+    style: { top: "20%", right: "20%" },
+    delay: "2.1s",
+    duration: "4.2s",
+    hideOnMobile: true,
+  },
   // 가운데 (카드 옆)
   { key: 'disgust', size: 30, style: { top: '41%', left: '7%' }, delay: '0.3s', duration: '3.6s', hideOnMobile: true },
   { key: 'anxiety', size: 36, style: { top: '37%', right: '7%' }, delay: '2.2s', duration: '4.8s' },
