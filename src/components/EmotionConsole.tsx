@@ -31,12 +31,12 @@ const EmotionConsole = forwardRef<EmotionConsoleHandle>(
     const levers = useRef<Array<HTMLDivElement | null>>([]);
     const dominant = useRef<number>(0);
 
-  useImperativeHandle(
-    ref,
-    () => ({
-      update(scores) {
-        let best = -1;
-        let bestIndex = 0;
+    useImperativeHandle(
+      ref,
+      () => ({
+        update(scores) {
+          let best = -1;
+          let bestIndex = 0;
 
         ORDER.forEach((key, i) => {
           const value = Math.max(0, Math.min(100, scores[key]));
