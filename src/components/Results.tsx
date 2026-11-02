@@ -18,12 +18,12 @@ interface ResultsProps {
 }
 
 const LEVEL_INFO: Record<
-  AnalysisSummary['stressLevel'],
+  AnalysisSummary["stressLevel"],
   { text: string; emoji: string; color: string }
 > = {
-  low: { text: '여유로워요', emoji: '🌱', color: 'var(--sage)' },
-  medium: { text: '조금 지쳐 있어요', emoji: '☁️', color: 'var(--mustard)' },
-  high: { text: '많이 힘들어요', emoji: '🌧️', color: 'var(--maroon)' },
+  low: { text: "여유로워요", emoji: "🌱", color: "var(--sage)" },
+  medium: { text: "조금 지쳐 있어요", emoji: "☁️", color: "var(--mustard)" },
+  high: { text: "많이 힘들어요", emoji: "🌧️", color: "var(--maroon)" },
 };
 
 // 카운트업 숫자만 소유하는 leaf — rAF마다의 setState가 이 텍스트 노드에만 갇혀
