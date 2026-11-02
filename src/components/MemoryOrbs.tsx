@@ -109,7 +109,7 @@ function MemoryOrbs({ paused = false }: MemoryOrbsProps) {
             ["--glow" as string]: CHARACTER_GLOW[item.key],
             animationDelay: item.delay,
             animationDuration: item.duration,
-            animationPlayState: paused ? 'paused' : 'running',
+            animationPlayState: paused ? "paused" : "running",
           }}
         >
           <EmotionCharacter emotion={item.key} size={item.size} />
