@@ -28,17 +28,17 @@ const DETECTION_INTERVAL = perfProfile.detectionIntervalMs; // 얼굴 감지 목
 
 // 추정 심박수에 따른 상태 라벨
 const heartRateLabel = (bpm: number): string => {
-  if (bpm < 70) return '아주 안정적이에요';
-  if (bpm < 90) return '편안한 상태예요';
-  if (bpm < 105) return '살짝 긴장했어요';
-  return '많이 두근거려요';
+  if (bpm < 70) return "아주 안정적이에요";
+  if (bpm < 90) return "편안한 상태예요";
+  if (bpm < 105) return "살짝 긴장했어요";
+  return "많이 두근거려요";
 };
 
 // 모델 로드 실패는 WASM/모델 파일 다운로드 실패 — 개발 중에는 대부분 dev 서버가 꺼진 경우
 const modelLoadErrorMessage = (): string =>
   import.meta.env.DEV
-    ? '분석 모델을 불러오지 못했습니다. 개발 서버가 실행 중인지 확인한 뒤 페이지를 새로고침해주세요.'
-    : '분석 모델을 불러오지 못했습니다. 네트워크 연결을 확인한 뒤 다시 시도해주세요.';
+    ? "분석 모델을 불러오지 못했습니다. 개발 서버가 실행 중인지 확인한 뒤 페이지를 새로고침해주세요."
+    : "분석 모델을 불러오지 못했습니다. 네트워크 연결을 확인한 뒤 다시 시도해주세요.";
 
 const startErrorMessage = (err: unknown): string => {
   if (err instanceof DOMException) {
