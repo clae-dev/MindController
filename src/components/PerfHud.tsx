@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react';
-import type { CSSProperties } from 'react';
-import { perfProfile } from '../utils/tvMode';
-import { perfStats } from '../utils/perfStats';
-import type { PerfStats } from '../utils/perfStats';
+import { useEffect, useState } from "react";
+import type { CSSProperties } from "react";
+import { perfProfile } from "../utils/tvMode";
+import { perfStats } from "../utils/perfStats";
+import type { PerfStats } from "../utils/perfStats";
 
 /**
  * 성능 HUD — `?debug=1`일 때만 마운트된다.
@@ -13,7 +13,7 @@ import type { PerfStats } from '../utils/perfStats';
 const POLL_MS = 500;
 
 const boxStyle: CSSProperties = {
-  position: 'fixed',
+  position: "fixed",
   top: 8,
   left: 8,
   zIndex: 9999,
