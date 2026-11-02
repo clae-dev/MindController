@@ -76,7 +76,7 @@ export default function Results({ result, onReset }: ResultsProps) {
         <div className="emotion-hero">
           <div
             className="emotion-circle"
-            style={{ ['--glow' as string]: orbGlow }}
+            style={{ ["--glow" as string]: orbGlow }}
           >
             <EmotionCharacter
               emotion={orbCharacter}
@@ -86,9 +86,7 @@ export default function Results({ result, onReset }: ResultsProps) {
               label={result.keyword}
             />
           </div>
-          <p className="emotion-name">
-            {CHARACTER_NAME[orbCharacter]} 구슬
-          </p>
+          <p className="emotion-name">{CHARACTER_NAME[orbCharacter]} 구슬</p>
           <p className="emotion-caption">{result.emotionDetail}</p>
         </div>
 
