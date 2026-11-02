@@ -50,8 +50,8 @@ export default function PerfHud() {
     `mode     ${perfProfile.tv ? "tv" : "default"} (${perfProfile.tvSource})`,
     `backend  ${snap.backend}   delegate ${snap.delegate}${perfProfile.delegate === "CPU" ? " (forced)" : ""}`,
     `detect   ${fmt(snap.detectMs)} ms   loop ${fmt(snap.loopFps)} fps (target ${(1000 / perfProfile.detectionIntervalMs).toFixed(1)})`,
-    `capture  ${perfProfile.captureWidth}x${perfProfile.captureHeight} → ${snap.captureW || '-'}x${snap.captureH || '-'}`,
-    `overlay  ${perfProfile.drawOverlay ? 'on' : 'off'}   lottie ${perfProfile.lottie}`,
+    `capture  ${perfProfile.captureWidth}x${perfProfile.captureHeight} → ${snap.captureW || "-"}x${snap.captureH || "-"}`,
+    `overlay  ${perfProfile.drawOverlay ? "on" : "off"}   lottie ${perfProfile.lottie}`,
     `frames   ${snap.frames}   faces ${snap.faces}   errors ${snap.errors}`,
     snap.lastError ? `error    ${snap.lastError.slice(0, 90)}` : null,
     `view     ${window.innerWidth}x${window.innerHeight} @${window.devicePixelRatio}   cores ${cores}`,
@@ -60,7 +60,7 @@ export default function PerfHud() {
 
   return (
     <div style={boxStyle} aria-hidden="true">
-      {lines.join('\n')}
+      {lines.join("\n")}
     </div>
   );
 }
