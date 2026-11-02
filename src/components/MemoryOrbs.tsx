@@ -48,12 +48,45 @@ const ITEMS: OrbItem[] = [
     hideOnMobile: true,
   },
   // 가운데 (카드 옆)
-  { key: 'disgust', size: 30, style: { top: '41%', left: '7%' }, delay: '0.3s', duration: '3.6s', hideOnMobile: true },
-  { key: 'anxiety', size: 36, style: { top: '37%', right: '7%' }, delay: '2.2s', duration: '4.8s' },
+  {
+    key: "disgust",
+    size: 30,
+    style: { top: "41%", left: "7%" },
+    delay: "0.3s",
+    duration: "3.6s",
+    hideOnMobile: true,
+  },
+  {
+    key: "anxiety",
+    size: 36,
+    style: { top: "37%", right: "7%" },
+    delay: "2.2s",
+    duration: "4.8s",
+  },
   // 아래쪽 (구슬 선반 근처)
-  { key: 'anger', size: 40, style: { bottom: '15%', left: '7%' }, delay: '0s', duration: '6s' },
-  { key: 'ennui', size: 38, style: { bottom: '14%', right: '8%' }, delay: '1.2s', duration: '5.5s', hideOnMobile: true },
-  { key: 'embarrassment', size: 28, style: { bottom: '7%', left: '24%' }, delay: '0.9s', duration: '4.6s', hideOnMobile: true },
+  {
+    key: "anger",
+    size: 40,
+    style: { bottom: "15%", left: "7%" },
+    delay: "0s",
+    duration: "6s",
+  },
+  {
+    key: "ennui",
+    size: 38,
+    style: { bottom: "14%", right: "8%" },
+    delay: "1.2s",
+    duration: "5.5s",
+    hideOnMobile: true,
+  },
+  {
+    key: "embarrassment",
+    size: 28,
+    style: { bottom: "7%", left: "24%" },
+    delay: "0.9s",
+    duration: "4.6s",
+    hideOnMobile: true,
+  },
 ];
 
 interface MemoryOrbsProps {
