@@ -101,12 +101,12 @@ function MemoryOrbs({ paused = false }: MemoryOrbsProps) {
       {ITEMS.map((item) => (
         <span
           key={item.key}
-          className={`memory-orb${item.hideOnMobile ? ' memory-orb-sm-hide' : ''}`}
+          className={`memory-orb${item.hideOnMobile ? " memory-orb-sm-hide" : ""}`}
           style={{
             ...item.style,
             width: item.size,
             height: item.size,
-            ['--glow' as string]: CHARACTER_GLOW[item.key],
+            ["--glow" as string]: CHARACTER_GLOW[item.key],
             animationDelay: item.delay,
             animationDuration: item.duration,
             animationPlayState: paused ? 'paused' : 'running',
