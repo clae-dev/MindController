@@ -44,7 +44,7 @@ export default function Results({ result, onReset }: ResultsProps) {
 
   const level = LEVEL_INFO[result.stressLevel];
   // 오늘의 기억 구슬 = 가장 강한 감정의 캐릭터
-  const orbCharacter = EMOTION_CHARACTER[result.primaryEmotion] ?? 'ennui';
+  const orbCharacter = EMOTION_CHARACTER[result.primaryEmotion] ?? "ennui";
   const orbGlow = emotionGlow(result.primaryEmotion);
 
   // 감정 분포: 상위 3개 (1% 미만 제외)
@@ -65,7 +65,7 @@ export default function Results({ result, onReset }: ResultsProps) {
           </span>
           <h1>
             오늘의 기억 구슬
-            {result.stressLevel === 'low' && (
+            {result.stressLevel === "low" && (
               <span className="header-party" aria-hidden="true">
                 <AnimatedEmoji emoji="🥳" size={26} />
               </span>
