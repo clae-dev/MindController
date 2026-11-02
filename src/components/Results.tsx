@@ -139,7 +139,9 @@ export default function Results({ result, onReset }: ResultsProps) {
             <div className="gauge-fill" style={{ width: `${gaugeValue}%` }} />
           </div>
           <div className="score-value">
-            <b style={{ color: level.color }}><CountUp target={result.stressIndex} /></b>
+            <b style={{ color: level.color }}>
+              <CountUp target={result.stressIndex} />
+            </b>
             <span>/ 100</span>
           </div>
         </div>
