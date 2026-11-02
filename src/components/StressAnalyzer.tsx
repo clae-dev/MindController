@@ -103,7 +103,7 @@ export default function StressAnalyzer() {
   const startAnalysis = async () => {
     try {
       setError(null);
-      setStatus('detecting');
+      setStatus("detecting");
       setTimeRemaining(ANALYSIS_DURATION);
       heartRateService.reset();
       // 10초 뒤 결과 화면이 즉시 뜨도록 결과 청크(JS+CSS)를 분석 중에 미리 받아둔다
@@ -158,9 +158,15 @@ export default function StressAnalyzer() {
           };
 
           if (emotionScoresCollected.length > 0) {
-            (Object.keys(averageEmotionScores) as Array<keyof EmotionScores>).forEach((emotion) => {
-              const sum = emotionScoresCollected.reduce((acc, scores) => acc + scores[emotion], 0);
-              averageEmotionScores[emotion] = sum / emotionScoresCollected.length;
+            (
+              Object.keys(averageEmotionScores) as Array<keyof EmotionScores>
+            ).forEach((emotion) => {
+              const sum = emotionScoresCollected.reduce(
+                (acc, scores) => acc + scores[emotion],
+                0,
+              );
+              averageEmotionScores[emotion] =
+                sum / emotionScoresCollected.length;
             });
           }
 
