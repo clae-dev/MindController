@@ -1,16 +1,16 @@
-import { useEffect, useState } from 'react';
-import type { AnalysisSummary } from '../types/index';
-import { EMOTION_NAMES } from '../services/emotionAnalysis';
-import { useCountUp } from '../hooks/useCountUp';
-import AnimatedEmoji from './AnimatedEmoji';
-import BrandFooter from './BrandFooter';
-import MemoryOrbs from './MemoryOrbs';
+import { useEffect, useState } from "react";
+import type { AnalysisSummary } from "../types/index";
+import { EMOTION_NAMES } from "../services/emotionAnalysis";
+import { useCountUp } from "../hooks/useCountUp";
+import AnimatedEmoji from "./AnimatedEmoji";
+import BrandFooter from "./BrandFooter";
+import MemoryOrbs from "./MemoryOrbs";
 import EmotionCharacter, {
   EMOTION_CHARACTER,
   CHARACTER_NAME,
   emotionGlow,
-} from './EmotionCharacter';
-import '../styles/Results.css';
+} from "./EmotionCharacter";
+import "../styles/Results.css";
 
 interface ResultsProps {
   result: AnalysisSummary;
