@@ -44,11 +44,11 @@ export default function PerfHud() {
 
   const ua = navigator.userAgent;
   const uaTail = ua.length > 70 ? `…${ua.slice(-70)}` : ua;
-  const cores = navigator.hardwareConcurrency ?? '-';
+  const cores = navigator.hardwareConcurrency ?? "-";
 
   const lines = [
-    `mode     ${perfProfile.tv ? 'tv' : 'default'} (${perfProfile.tvSource})`,
-    `backend  ${snap.backend}   delegate ${snap.delegate}${perfProfile.delegate === 'CPU' ? ' (forced)' : ''}`,
+    `mode     ${perfProfile.tv ? "tv" : "default"} (${perfProfile.tvSource})`,
+    `backend  ${snap.backend}   delegate ${snap.delegate}${perfProfile.delegate === "CPU" ? " (forced)" : ""}`,
     `detect   ${fmt(snap.detectMs)} ms   loop ${fmt(snap.loopFps)} fps (target ${(1000 / perfProfile.detectionIntervalMs).toFixed(1)})`,
     `capture  ${perfProfile.captureWidth}x${perfProfile.captureHeight} → ${snap.captureW || '-'}x${snap.captureH || '-'}`,
     `overlay  ${perfProfile.drawOverlay ? 'on' : 'off'}   lottie ${perfProfile.lottie}`,
