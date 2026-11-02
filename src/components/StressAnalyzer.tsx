@@ -80,10 +80,10 @@ export default function StressAnalyzer() {
         loadTensionDetector().catch(() => {});
       })
       .catch((err) => {
-        console.error('Model preload error:', err);
+        console.error("Model preload error:", err);
         if (!cancelled) {
           setError(modelLoadErrorMessage());
-          setStatus('error');
+          setStatus("error");
         }
       });
     return () => {
