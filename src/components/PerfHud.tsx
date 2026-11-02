@@ -25,13 +25,14 @@ const boxStyle: CSSProperties = {
   fontFamily: "ui-monospace, Menlo, Consolas, monospace",
   fontSize: perfProfile.tv ? 14 : 12,
   lineHeight: 1.45,
-  whiteSpace: 'pre',
-  maxWidth: '60vw',
-  overflow: 'hidden',
-  textOverflow: 'ellipsis',
+  whiteSpace: "pre",
+  maxWidth: "60vw",
+  overflow: "hidden",
+  textOverflow: "ellipsis",
 };
 
-const fmt = (n: number, digits = 1): string => (n > 0 ? n.toFixed(digits) : '-');
+const fmt = (n: number, digits = 1): string =>
+  n > 0 ? n.toFixed(digits) : "-";
 
 export default function PerfHud() {
   const [snap, setSnap] = useState<PerfStats>(() => ({ ...perfStats }));
