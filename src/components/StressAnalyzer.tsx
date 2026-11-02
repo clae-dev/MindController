@@ -43,12 +43,12 @@ const modelLoadErrorMessage = (): string =>
 const startErrorMessage = (err: unknown): string => {
   if (err instanceof DOMException) {
     switch (err.name) {
-      case 'NotAllowedError':
-        return '웹캠 접근이 차단되었습니다. 브라우저의 카메라 권한을 허용해주세요.';
-      case 'NotFoundError':
-        return '사용 가능한 웹캠을 찾을 수 없습니다. 카메라 연결을 확인해주세요.';
-      case 'NotReadableError':
-        return '웹캠을 사용할 수 없습니다. 다른 프로그램이 카메라를 사용 중인지 확인해주세요.';
+      case "NotAllowedError":
+        return "웹캠 접근이 차단되었습니다. 브라우저의 카메라 권한을 허용해주세요.";
+      case "NotFoundError":
+        return "사용 가능한 웹캠을 찾을 수 없습니다. 카메라 연결을 확인해주세요.";
+      case "NotReadableError":
+        return "웹캠을 사용할 수 없습니다. 다른 프로그램이 카메라를 사용 중인지 확인해주세요.";
     }
   }
   // 웹캠 단계가 아니면 모델 로드(WASM/모델 파일 다운로드) 단계의 실패
@@ -62,8 +62,8 @@ export default function StressAnalyzer() {
   const detectLoopRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const runningRef = useRef(false);
   const consoleRef = useRef<EmotionConsoleHandle>(null);
-  const [status, setStatus] = useState<AnalysisStatus>('idle');
-  const [appMode, setAppMode] = useState<'mind' | 'tension'>('mind');
+  const [status, setStatus] = useState<AnalysisStatus>("idle");
+  const [appMode, setAppMode] = useState<"mind" | "tension">("mind");
   const [modelReady, setModelReady] = useState(false);
   const [timeRemaining, setTimeRemaining] = useState<number>(ANALYSIS_DURATION);
   const [result, setResult] = useState<AnalysisSummary | null>(null);
