@@ -1,21 +1,25 @@
-import { useState, useRef, useEffect, lazy, Suspense } from 'react';
-import type { AnalysisStatus, AnalysisSummary, EmotionScores } from '../types/index';
-import { faceDetectionService } from '../services/faceDetection';
-import { perfProfile } from '../utils/tvMode';
-import { emotionAnalysisService } from '../services/emotionAnalysis';
-import { populationCalibration } from '../services/populationCalibration';
-import { heartRateService } from '../services/heartRate';
-import AnimatedEmoji from './AnimatedEmoji';
-import BrandFooter from './BrandFooter';
-import MemoryOrbs from './MemoryOrbs';
-import EmotionCharacter, { CHARACTER_NAME } from './EmotionCharacter';
-import EmotionConsole from './EmotionConsole';
-import type { EmotionConsoleHandle } from './EmotionConsole';
-import '../styles/StressAnalyzer.css';
+import { useState, useRef, useEffect, lazy, Suspense } from "react";
+import type {
+  AnalysisStatus,
+  AnalysisSummary,
+  EmotionScores,
+} from "../types/index";
+import { faceDetectionService } from "../services/faceDetection";
+import { perfProfile } from "../utils/tvMode";
+import { emotionAnalysisService } from "../services/emotionAnalysis";
+import { populationCalibration } from "../services/populationCalibration";
+import { heartRateService } from "../services/heartRate";
+import AnimatedEmoji from "./AnimatedEmoji";
+import BrandFooter from "./BrandFooter";
+import MemoryOrbs from "./MemoryOrbs";
+import EmotionCharacter, { CHARACTER_NAME } from "./EmotionCharacter";
+import EmotionConsole from "./EmotionConsole";
+import type { EmotionConsoleHandle } from "./EmotionConsole";
+import "../styles/StressAnalyzer.css";
 
 // 결과·긴장 화면은 사용자 상호작용 후에야 필요하므로 분리 로드해 첫 진입 번들을 줄임
-const loadResults = () => import('./Results');
-const loadTensionDetector = () => import('./TensionDetector');
+const loadResults = () => import("./Results");
+const loadTensionDetector = () => import("./TensionDetector");
 const Results = lazy(loadResults);
 const TensionDetector = lazy(loadTensionDetector);
 
