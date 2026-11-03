@@ -1,23 +1,38 @@
-import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
-import type { FaceFrame, TensionSummary, QuestionResult, SmileResult, TensionBreakdown } from '../types/index';
-import { faceDetectionService } from '../services/faceDetection';
-import { perfProfile } from '../utils/tvMode';
-import { heartRateService } from '../services/heartRate';
-import { tensionAnalysisService } from '../services/tensionAnalysis';
-import { computeSmileAuthenticity, meanEyeEngage } from '../services/smileAnalysis';
-import { pickQuestions } from '../data/tensionQuestions';
-import { useCountUp } from '../hooks/useCountUp';
-import AnimatedEmoji from './AnimatedEmoji';
-import BrandFooter from './BrandFooter';
-import MemoryOrbs from './MemoryOrbs';
-import EmotionCharacter from './EmotionCharacter';
-import '../styles/TensionDetector.css';
+import {
+  forwardRef,
+  useEffect,
+  useImperativeHandle,
+  useRef,
+  useState,
+} from "react";
+import type {
+  FaceFrame,
+  TensionSummary,
+  QuestionResult,
+  SmileResult,
+  TensionBreakdown,
+} from "../types/index";
+import { faceDetectionService } from "../services/faceDetection";
+import { perfProfile } from "../utils/tvMode";
+import { heartRateService } from "../services/heartRate";
+import { tensionAnalysisService } from "../services/tensionAnalysis";
+import {
+  computeSmileAuthenticity,
+  meanEyeEngage,
+} from "../services/smileAnalysis";
+import { pickQuestions } from "../data/tensionQuestions";
+import { useCountUp } from "../hooks/useCountUp";
+import AnimatedEmoji from "./AnimatedEmoji";
+import BrandFooter from "./BrandFooter";
+import MemoryOrbs from "./MemoryOrbs";
+import EmotionCharacter from "./EmotionCharacter";
+import "../styles/TensionDetector.css";
 
 interface TensionDetectorProps {
   onBack: () => void;
 }
 
-type SubMode = 'free' | 'question' | 'smile';
+type SubMode = "free" | "question" | "smile";
 type Phase =
   | 'menu'
   | 'detecting'
