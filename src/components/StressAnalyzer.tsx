@@ -292,12 +292,12 @@ export default function StressAnalyzer() {
       const stream = videoRef.current.srcObject as MediaStream;
       stream.getTracks().forEach((track) => track.stop());
     }
-    setStatus('idle');
+    setStatus("idle");
     setTimeRemaining(ANALYSIS_DURATION);
   };
 
   const resetAnalysis = () => {
-    setStatus('idle');
+    setStatus("idle");
     setResult(null);
     setError(null);
     setTimeRemaining(ANALYSIS_DURATION);
