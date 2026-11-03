@@ -477,7 +477,12 @@ export default function StressAnalyzer() {
         {status === "error" && (
           <div className="card error-state">
             <div className="hero-emoji">
-              <EmotionCharacter emotion="sadness" size={92} orb label="머쓱한 얼굴" />
+              <EmotionCharacter
+                emotion="sadness"
+                size={92}
+                orb
+                label="머쓱한 얼굴"
+              />
             </div>
             <p className="error-message">{error}</p>
             <button className="start-button" onClick={resetAnalysis}>
