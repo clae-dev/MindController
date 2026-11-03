@@ -194,7 +194,7 @@ export default function StressAnalyzer() {
           // 표정 묘사 (강도 + 보조 감정 반영)
           const { label, detail } = emotionAnalysisService.describeEmotion(
             averageEmotionScores,
-            primaryEmotion
+            primaryEmotion,
           );
 
           // 심박 추정 (rPPG) — 신뢰도가 충분할 때만 결과에 포함
@@ -209,7 +209,7 @@ export default function StressAnalyzer() {
 
           // 결과 저장
           const stressLevel =
-            stressIndex < 33 ? 'low' : stressIndex < 66 ? 'medium' : 'high';
+            stressIndex < 33 ? "low" : stressIndex < 66 ? "medium" : "high";
           const summary: AnalysisSummary = {
             primaryEmotion,
             stressLevel,
