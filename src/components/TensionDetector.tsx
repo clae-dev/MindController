@@ -125,7 +125,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   // 루프 로직용 ref (리렌더 없이 갱신)
   const phaseRef = useRef<Phase>("menu");
   const phaseStartRef = useRef(0);
-  const subModeRef = useRef<SubMode>('free');
+  const subModeRef = useRef<SubMode>("free");
   const questionsRef = useRef<string[]>([]);
   const qIndexRef = useRef(0);
   const qResultsRef = useRef<QuestionResult[]>([]);
@@ -133,7 +133,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   const smileBaselineFramesRef = useRef<FaceFrame[]>([]);
 
   // 렌더링용 state
-  const [phase, setPhaseState] = useState<Phase>('menu');
+  const [phase, setPhaseState] = useState<Phase>("menu");
   const [error, setError] = useState<string | null>(null);
   const [countdown, setCountdown] = useState(BASELINE_SEC);
   // 카운트다운은 초당 한 번만 바뀌므로, 정수 초가 바뀔 때만 setState해 매 프레임(10fps)
