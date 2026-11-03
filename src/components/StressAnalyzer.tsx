@@ -308,9 +308,9 @@ export default function StressAnalyzer() {
         .loadModel()
         .then(() => setModelReady(true))
         .catch((err) => {
-          console.error('Model preload error:', err);
+          console.error("Model preload error:", err);
           setError(modelLoadErrorMessage());
-          setStatus('error');
+          setStatus("error");
         });
     }
   };
