@@ -246,13 +246,15 @@ export default function StressAnalyzer() {
           if (scores) {
             if (!analysisStarted) {
               analysisStarted = true;
-              setStatus('analyzing');
+              setStatus("analyzing");
 
               // 벽시계 기준 카운트다운: 얼굴 인식 시점부터 정확히 ANALYSIS_DURATION초
               const startTs = performance.now();
               timerRef.current = setInterval(() => {
                 const elapsed = (performance.now() - startTs) / 1000;
-                setTimeRemaining(Math.max(0, Math.ceil(ANALYSIS_DURATION - elapsed)));
+                setTimeRemaining(
+                  Math.max(0, Math.ceil(ANALYSIS_DURATION - elapsed)),
+                );
                 if (elapsed >= ANALYSIS_DURATION) {
                   finishAnalysis();
                 }
