@@ -225,14 +225,14 @@ export default function StressAnalyzer() {
           };
 
           setResult(summary);
-          setStatus('completed');
+          setStatus("completed");
 
           // 스트림 종료
           stream.getTracks().forEach((track) => track.stop());
         } catch (err) {
-          console.error('Analysis error:', err);
-          setError('분석 중 오류가 발생했습니다.');
-          setStatus('error');
+          console.error("Analysis error:", err);
+          setError("분석 중 오류가 발생했습니다.");
+          setStatus("error");
         }
       };
 
