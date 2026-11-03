@@ -171,13 +171,15 @@ export default function StressAnalyzer() {
           }
 
           // 표정만으로 스트레스 지수 계산
-          const rawStressIndex = emotionAnalysisService.calculateStressFromFace(
-            averageEmotionScores
-          );
+          const rawStressIndex =
+            emotionAnalysisService.calculateStressFromFace(
+              averageEmotionScores,
+            );
 
           // 분포 기반 자동 보정: 원점수로 통계를 쌓고, 누적 분포에 비추어 보정
           populationCalibration.record(averageEmotionScores, rawStressIndex);
-          const stressIndex = populationCalibration.calibrateStress(rawStressIndex);
+          const stressIndex =
+            populationCalibration.calibrateStress(rawStressIndex);
 
           // 주요 감정 결정
           const primaryEmotion = faceDetectionService.getPrimaryEmotion(averageEmotionScores);
