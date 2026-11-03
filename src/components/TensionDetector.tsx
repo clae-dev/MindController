@@ -34,16 +34,16 @@ interface TensionDetectorProps {
 
 type SubMode = "free" | "question" | "smile";
 type Phase =
-  | 'menu'
-  | 'detecting'
-  | 'baseline'
-  | 'live'
-  | 'qIntro'
-  | 'qCapture'
-  | 'smileBaseline'
-  | 'smileCapture'
-  | 'completed'
-  | 'error';
+  | "menu"
+  | "detecting"
+  | "baseline"
+  | "live"
+  | "qIntro"
+  | "qCapture"
+  | "smileBaseline"
+  | "smileCapture"
+  | "completed"
+  | "error";
 
 const DETECTION_INTERVAL = perfProfile.detectionIntervalMs; // ms — 프로파일(TV 모드)에 따름
 const BASELINE_SEC = 4;
@@ -55,9 +55,21 @@ const QUESTION_COUNT = 4;
 
 // 구간마다 나오는 감정 캐릭터: 편안 → 평온(따분), 약간 → 불안, 뚜렷 → 버럭
 const BAND_INFO = {
-  calm: { text: '아주 편안해 보였어요', character: 'ennui', color: 'var(--sage)' },
-  mild: { text: '약간의 긴장이 보였어요', character: 'anxiety', color: 'var(--anxiety)' },
-  tense: { text: '긴장이 뚜렷했어요', character: 'anger', color: 'var(--maroon)' },
+  calm: {
+    text: "아주 편안해 보였어요",
+    character: "ennui",
+    color: "var(--sage)",
+  },
+  mild: {
+    text: "약간의 긴장이 보였어요",
+    character: "anxiety",
+    color: "var(--anxiety)",
+  },
+  tense: {
+    text: "긴장이 뚜렷했어요",
+    character: "anger",
+    color: "var(--maroon)",
+  },
 } as const;
 
 const SIGNAL_LABELS: Record<keyof TensionBreakdown, string> = {
