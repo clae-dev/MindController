@@ -112,7 +112,7 @@ const startErrorMessage = (err: unknown): string => {
         return "웹캠을 사용할 수 없습니다. 다른 프로그램이 카메라를 사용 중인지 확인해주세요.";
     }
   }
-  return '분석 모델을 불러오지 못했습니다. 잠시 후 다시 시도해주세요.';
+  return "분석 모델을 불러오지 못했습니다. 잠시 후 다시 시도해주세요.";
 };
 
 export default function TensionDetector({ onBack }: TensionDetectorProps) {
@@ -123,7 +123,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   const streamRef = useRef<MediaStream | null>(null);
 
   // 루프 로직용 ref (리렌더 없이 갱신)
-  const phaseRef = useRef<Phase>('menu');
+  const phaseRef = useRef<Phase>("menu");
   const phaseStartRef = useRef(0);
   const subModeRef = useRef<SubMode>('free');
   const questionsRef = useRef<string[]>([]);
