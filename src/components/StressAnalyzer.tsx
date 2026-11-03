@@ -334,7 +334,9 @@ export default function StressAnalyzer() {
   const measuring = status === "detecting" || status === "analyzing";
 
   return (
-    <div className={`stress-analyzer hall-scene${measuring ? ' is-measuring' : ''}`}>
+    <div
+      className={`stress-analyzer hall-scene${measuring ? " is-measuring" : ""}`}
+    >
       <MemoryOrbs paused={measuring} />
       <div className="container">
         <header className="page-header">
@@ -350,7 +352,7 @@ export default function StressAnalyzer() {
           </p>
         </header>
 
-        {status === 'idle' && (
+        {status === "idle" && (
           <div className="card idle-state">
             <div className="hero-emoji">
               <EmotionCharacter
