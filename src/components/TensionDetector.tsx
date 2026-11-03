@@ -73,17 +73,29 @@ const BAND_INFO = {
 } as const;
 
 const SIGNAL_LABELS: Record<keyof TensionBreakdown, string> = {
-  facial: '표정 긴장',
-  instability: '미세표정의 흔들림',
-  blink: '깜빡임 변화',
-  gaze: '시선·고개 움직임',
-  heart: '심박 상승',
+  facial: "표정 긴장",
+  instability: "미세표정의 흔들림",
+  blink: "깜빡임 변화",
+  gaze: "시선·고개 움직임",
+  heart: "심박 상승",
 };
 
 const SMILE_INFO = {
-  genuine: { emoji: '😄', text: '진짜 웃음이에요!', desc: '눈가까지 함께 웃는 Duchenne 미소예요' },
-  forced: { emoji: '😬', text: '살짝 억지 웃음?', desc: '입은 웃는데 눈가 근육은 덜 움직였어요' },
-  faint: { emoji: '🙂', text: '미소가 약했어요', desc: '조금 더 활짝 웃어볼까요?' },
+  genuine: {
+    emoji: "😄",
+    text: "진짜 웃음이에요!",
+    desc: "눈가까지 함께 웃는 Duchenne 미소예요",
+  },
+  forced: {
+    emoji: "😬",
+    text: "살짝 억지 웃음?",
+    desc: "입은 웃는데 눈가 근육은 덜 움직였어요",
+  },
+  faint: {
+    emoji: "🙂",
+    text: "미소가 약했어요",
+    desc: "조금 더 활짝 웃어볼까요?",
+  },
 } as const;
 
 const bandOf = (t: number): keyof typeof BAND_INFO =>
