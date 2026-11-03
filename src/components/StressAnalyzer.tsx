@@ -278,9 +278,9 @@ export default function StressAnalyzer() {
       };
       detectLoop();
     } catch (err) {
-      console.error('Start analysis error:', err);
+      console.error("Start analysis error:", err);
       setError(startErrorMessage(err));
-      setStatus('error');
+      setStatus("error");
     }
   };
 
