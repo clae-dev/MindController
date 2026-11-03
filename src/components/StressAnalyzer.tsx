@@ -450,8 +450,10 @@ export default function StressAnalyzer() {
                   <span
                     className="count-orb"
                     style={{
-                      ['--fill' as string]: `${
-                        ((ANALYSIS_DURATION - timeRemaining) / ANALYSIS_DURATION) * 100
+                      ["--fill" as string]: `${
+                        ((ANALYSIS_DURATION - timeRemaining) /
+                          ANALYSIS_DURATION) *
+                        100
                       }%`,
                     }}
                   >
@@ -472,7 +474,7 @@ export default function StressAnalyzer() {
           </div>
         )}
 
-        {status === 'error' && (
+        {status === "error" && (
           <div className="card error-state">
             <div className="hero-emoji">
               <EmotionCharacter emotion="sadness" size={92} orb label="머쓱한 얼굴" />
