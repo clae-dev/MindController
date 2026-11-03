@@ -323,7 +323,7 @@ export default function StressAnalyzer() {
     );
   }
 
-  if (result && status === 'completed') {
+  if (result && status === "completed") {
     return (
       <Suspense fallback={null}>
         <Results result={result} onReset={resetAnalysis} />
@@ -331,7 +331,7 @@ export default function StressAnalyzer() {
     );
   }
 
-  const measuring = status === 'detecting' || status === 'analyzing';
+  const measuring = status === "detecting" || status === "analyzing";
 
   return (
     <div className={`stress-analyzer hall-scene${measuring ? ' is-measuring' : ''}`}>
