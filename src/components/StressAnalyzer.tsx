@@ -315,10 +315,10 @@ export default function StressAnalyzer() {
     }
   };
 
-  if (appMode === 'tension') {
+  if (appMode === "tension") {
     return (
       <Suspense fallback={null}>
-        <TensionDetector onBack={() => setAppMode('mind')} />
+        <TensionDetector onBack={() => setAppMode("mind")} />
       </Suspense>
     );
   }
