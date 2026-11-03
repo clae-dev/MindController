@@ -182,12 +182,13 @@ export default function StressAnalyzer() {
             populationCalibration.calibrateStress(rawStressIndex);
 
           // 주요 감정 결정
-          const primaryEmotion = faceDetectionService.getPrimaryEmotion(averageEmotionScores);
+          const primaryEmotion =
+            faceDetectionService.getPrimaryEmotion(averageEmotionScores);
 
           // 권장사항
           const recommendation = emotionAnalysisService.getRecommendation(
             stressIndex,
-            primaryEmotion
+            primaryEmotion,
           );
 
           // 표정 묘사 (강도 + 보조 감정 반영)
