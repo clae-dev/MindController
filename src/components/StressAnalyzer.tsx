@@ -403,7 +403,15 @@ export default function StressAnalyzer() {
               <p className="roster-title">오늘 본부를 지키는 감정들</p>
               <div className="roster-list">
                 {(
-                  ['joy', 'sadness', 'anger', 'disgust', 'fear', 'anxiety', 'ennui'] as const
+                  [
+                    "joy",
+                    "sadness",
+                    "anger",
+                    "disgust",
+                    "fear",
+                    "anxiety",
+                    "ennui",
+                  ] as const
                 ).map((key) => (
                   <EmotionCharacter
                     key={key}
@@ -430,7 +438,7 @@ export default function StressAnalyzer() {
               />
               <canvas ref={canvasRef} className="landmark-canvas" />
             </div>
-            {status === 'detecting' ? (
+            {status === "detecting" ? (
               <div className="status-line">
                 <AnimatedEmoji emoji="👀" size={24} label="두리번" />
                 얼굴을 찾고 있어요… 카메라를 바라봐 주세요
