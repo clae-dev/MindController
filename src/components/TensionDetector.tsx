@@ -99,17 +99,17 @@ const SMILE_INFO = {
 } as const;
 
 const bandOf = (t: number): keyof typeof BAND_INFO =>
-  t < 33 ? 'calm' : t < 66 ? 'mild' : 'tense';
+  t < 33 ? "calm" : t < 66 ? "mild" : "tense";
 
 const startErrorMessage = (err: unknown): string => {
   if (err instanceof DOMException) {
     switch (err.name) {
-      case 'NotAllowedError':
-        return '웹캠 접근이 차단되었습니다. 브라우저의 카메라 권한을 허용해주세요.';
-      case 'NotFoundError':
-        return '사용 가능한 웹캠을 찾을 수 없습니다. 카메라 연결을 확인해주세요.';
-      case 'NotReadableError':
-        return '웹캠을 사용할 수 없습니다. 다른 프로그램이 카메라를 사용 중인지 확인해주세요.';
+      case "NotAllowedError":
+        return "웹캠 접근이 차단되었습니다. 브라우저의 카메라 권한을 허용해주세요.";
+      case "NotFoundError":
+        return "사용 가능한 웹캠을 찾을 수 없습니다. 카메라 연결을 확인해주세요.";
+      case "NotReadableError":
+        return "웹캠을 사용할 수 없습니다. 다른 프로그램이 카메라를 사용 중인지 확인해주세요.";
     }
   }
   return '분석 모델을 불러오지 못했습니다. 잠시 후 다시 시도해주세요.';
