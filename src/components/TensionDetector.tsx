@@ -148,10 +148,14 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   // 라이브 게이지는 imperative 핸들로만 갱신해 10fps 동안 부모(헤더·영상·버튼)
   // 재조정을 건너뛴다. 변화 게이팅은 LiveGauge 내부 setVal 비교에서 처리.
   const gaugeRef = useRef<LiveGaugeHandle>(null);
-  const [currentQuestion, setCurrentQuestion] = useState('');
+  const [currentQuestion, setCurrentQuestion] = useState("");
   const [qProgress, setQProgress] = useState({ index: 0, total: 0 });
-  const [tensionSummary, setTensionSummary] = useState<TensionSummary | null>(null);
-  const [questionResults, setQuestionResults] = useState<QuestionResult[] | null>(null);
+  const [tensionSummary, setTensionSummary] = useState<TensionSummary | null>(
+    null,
+  );
+  const [questionResults, setQuestionResults] = useState<
+    QuestionResult[] | null
+  >(null);
   const [smileResult, setSmileResult] = useState<SmileResult | null>(null);
 
   const setPhase = (p: Phase) => {
