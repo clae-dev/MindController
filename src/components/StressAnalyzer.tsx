@@ -389,10 +389,13 @@ export default function StressAnalyzer() {
               onClick={startAnalysis}
               disabled={!modelReady}
             >
-              {modelReady ? '마음 본부 들어가기' : '준비하고 있어요…'}
+              {modelReady ? "마음 본부 들어가기" : "준비하고 있어요…"}
             </button>
             <p className="hint">버튼을 누르면 카메라 사용 권한을 요청해요</p>
-            <button className="mode-switch" onClick={() => setAppMode('tension')}>
+            <button
+              className="mode-switch"
+              onClick={() => setAppMode("tension")}
+            >
               긴장 감지도 해볼래요 →
             </button>
 
