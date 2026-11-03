@@ -165,7 +165,8 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   };
 
   const stopStream = () => {
-    if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop());
+    if (streamRef.current)
+      streamRef.current.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
   };
 
@@ -181,7 +182,8 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     return () => {
       runningRef.current = false;
       if (detectLoopRef.current) clearTimeout(detectLoopRef.current);
-      if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop());
+      if (streamRef.current)
+        streamRef.current.getTracks().forEach((t) => t.stop());
       streamRef.current = null;
       faceDetectionService.unbind();
     };
