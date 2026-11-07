@@ -211,14 +211,14 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     const baseEye = meanEyeEngage(smileBaselineFramesRef.current);
     setSmileResult(computeSmileAuthenticity(smileFramesRef.current, baseEye));
     stopStream();
-    setPhase('completed');
+    setPhase("completed");
   };
 
   const beginQuestion = (idx: number) => {
     qIndexRef.current = idx;
     setCurrentQuestion(questionsRef.current[idx]);
     setQProgress({ index: idx, total: questionsRef.current.length });
-    setPhase('qIntro');
+    setPhase("qIntro");
   };
 
   // pushFrame은 항상 호출(세션 누산기 갱신)하되, 표시 갱신은 게이지 컴포넌트에 위임
