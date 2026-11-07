@@ -237,13 +237,13 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         else setPhase("baseline");
         break;
 
-      case 'baseline':
+      case "baseline":
         tensionAnalysisService.recordBaselineFrame(frame, now);
         updateCountdown(Math.max(0, Math.ceil(BASELINE_SEC - elapsed)));
         if (elapsed >= BASELINE_SEC) {
           tensionAnalysisService.finalizeBaseline();
-          if (subModeRef.current === 'question') beginQuestion(0);
-          else setPhase('live');
+          if (subModeRef.current === "question") beginQuestion(0);
+          else setPhase("live");
         }
         break;
 
