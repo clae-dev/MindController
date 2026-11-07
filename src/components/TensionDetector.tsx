@@ -247,11 +247,11 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         }
         break;
 
-      case 'live':
+      case "live":
         pushLive(frame, now);
         break;
 
-      case 'qIntro':
+      case "qIntro":
         updateCountdown(Math.max(0, Math.ceil(Q_INTRO_SEC - elapsed)));
         if (elapsed >= Q_INTRO_SEC) {
           tensionAnalysisService.beginSegment(questionsRef.current[qIndexRef.current]);
