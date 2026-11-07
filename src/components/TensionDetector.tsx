@@ -194,7 +194,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     if (detectLoopRef.current) clearTimeout(detectLoopRef.current);
     setTensionSummary(tensionAnalysisService.getSummary());
     stopStream();
-    setPhase('completed');
+    setPhase("completed");
   };
 
   const finishQuestion = () => {
@@ -202,7 +202,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     if (detectLoopRef.current) clearTimeout(detectLoopRef.current);
     setQuestionResults([...qResultsRef.current]);
     stopStream();
-    setPhase('completed');
+    setPhase("completed");
   };
 
   const finishSmile = () => {
