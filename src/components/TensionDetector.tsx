@@ -231,10 +231,10 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
     const elapsed = (now - phaseStartRef.current) / 1000;
 
     switch (phaseRef.current) {
-      case 'detecting':
+      case "detecting":
         // 얼굴이 잡히면 시작
-        if (subModeRef.current === 'smile') setPhase('smileBaseline');
-        else setPhase('baseline');
+        if (subModeRef.current === "smile") setPhase("smileBaseline");
+        else setPhase("baseline");
         break;
 
       case 'baseline':
