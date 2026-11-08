@@ -387,9 +387,9 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
           </p>
         </header>
 
-        {phase === 'menu' && (
+        {phase === "menu" && (
           <div className="card tension-menu">
-            <button className="mode-card" onClick={() => start('free')}>
+            <button className="mode-card" onClick={() => start("free")}>
               <span className="mode-emoji">
                 <EmotionCharacter emotion="ennui" size={44} orb />
               </span>
