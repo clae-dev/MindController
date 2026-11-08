@@ -338,7 +338,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
           // detect 소요 시간을 빼서 실제 주기를 목표에 맞춘다 (await 후 예약이라 백로그 없음, rPPG 샘플 간격 균일화)
           detectLoopRef.current = setTimeout(
             detectLoop,
-            Math.max(16, DETECTION_INTERVAL - (performance.now() - t0))
+            Math.max(16, DETECTION_INTERVAL - (performance.now() - t0)),
           );
         }
       };
@@ -346,7 +346,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
       runningRef.current = true;
       detectLoop();
     } catch (err) {
-      console.error('Start tension error:', err);
+      console.error("Start tension error:", err);
       stopEverything();
       setError(startErrorMessage(err));
       setPhase('error');
