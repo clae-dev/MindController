@@ -280,7 +280,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         if (elapsed >= SMILE_BASELINE_SEC) setPhase("smileCapture");
         break;
 
-      case 'smileCapture':
+      case "smileCapture":
         smileFramesRef.current.push(frame);
         updateCountdown(Math.max(0, Math.ceil(SMILE_SEC - elapsed)));
         if (elapsed >= SMILE_SEC) finishSmile();
@@ -302,7 +302,8 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
       setQuestionResults(null);
       setSmileResult(null);
       gaugeRef.current?.set(0, 1);
-      if (mode === 'question') questionsRef.current = pickQuestions(QUESTION_COUNT);
+      if (mode === "question")
+        questionsRef.current = pickQuestions(QUESTION_COUNT);
 
       setPhase('detecting');
 
