@@ -305,7 +305,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
       if (mode === "question")
         questionsRef.current = pickQuestions(QUESTION_COUNT);
 
-      setPhase('detecting');
+      setPhase("detecting");
 
       // 표시는 CSS로 확대하고, 캡처는 추론·캔버스 비용을 줄이려 낮춤
       // (얼굴 랜드마크는 내부적으로 더 낮은 해상도로 처리돼 정확도 영향 거의 없음)
@@ -332,7 +332,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
           const frame = await faceDetectionService.detectFaceFrame();
           if (frame) handleFrame(frame, performance.now());
         } catch (err) {
-          console.error('Tension detection error:', err);
+          console.error("Tension detection error:", err);
         }
         if (runningRef.current) {
           // detect 소요 시간을 빼서 실제 주기를 목표에 맞춘다 (await 후 예약이라 백로그 없음, rPPG 샘플 간격 균일화)
