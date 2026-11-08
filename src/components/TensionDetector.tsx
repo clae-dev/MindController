@@ -360,16 +360,18 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
   };
 
   const measuring =
-    phase === 'detecting' ||
-    phase === 'baseline' ||
-    phase === 'live' ||
-    phase === 'qIntro' ||
-    phase === 'qCapture' ||
-    phase === 'smileBaseline' ||
-    phase === 'smileCapture';
+    phase === "detecting" ||
+    phase === "baseline" ||
+    phase === "live" ||
+    phase === "qIntro" ||
+    phase === "qCapture" ||
+    phase === "smileBaseline" ||
+    phase === "smileCapture";
 
   return (
-    <div className={`stress-analyzer hall-scene${measuring ? ' is-measuring' : ''}`}>
+    <div
+      className={`stress-analyzer hall-scene${measuring ? " is-measuring" : ""}`}
+    >
       <MemoryOrbs paused={measuring} />
       <div className="container">
         <header className="page-header">
