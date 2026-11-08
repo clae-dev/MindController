@@ -254,12 +254,14 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
       case "qIntro":
         updateCountdown(Math.max(0, Math.ceil(Q_INTRO_SEC - elapsed)));
         if (elapsed >= Q_INTRO_SEC) {
-          tensionAnalysisService.beginSegment(questionsRef.current[qIndexRef.current]);
-          setPhase('qCapture');
+          tensionAnalysisService.beginSegment(
+            questionsRef.current[qIndexRef.current],
+          );
+          setPhase("qCapture");
         }
         break;
 
-      case 'qCapture': {
+      case "qCapture": {
         pushLive(frame, now);
         updateCountdown(Math.max(0, Math.ceil(Q_CAPTURE_SEC - elapsed)));
         if (elapsed >= Q_CAPTURE_SEC) {
