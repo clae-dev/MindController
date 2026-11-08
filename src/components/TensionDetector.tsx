@@ -273,11 +273,11 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         break;
       }
 
-      case 'smileBaseline':
+      case "smileBaseline":
         // 무표정 기준선: 흔들린 프레임은 제외하고 수집
         if (frame.headMotion < 0.02) smileBaselineFramesRef.current.push(frame);
         updateCountdown(Math.max(0, Math.ceil(SMILE_BASELINE_SEC - elapsed)));
-        if (elapsed >= SMILE_BASELINE_SEC) setPhase('smileCapture');
+        if (elapsed >= SMILE_BASELINE_SEC) setPhase("smileCapture");
         break;
 
       case 'smileCapture':
