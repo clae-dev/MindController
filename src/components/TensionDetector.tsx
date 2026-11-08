@@ -349,14 +349,14 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
       console.error("Start tension error:", err);
       stopEverything();
       setError(startErrorMessage(err));
-      setPhase('error');
+      setPhase("error");
     }
   };
 
   // 측정 중단 → 모드 메뉴로
   const cancel = () => {
     stopEverything();
-    setPhase('menu');
+    setPhase("menu");
   };
 
   const measuring =
