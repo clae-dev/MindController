@@ -618,12 +618,20 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
 }
 
 // 긴장 게이지 표시 (정적 결과·라이브 공용). 모듈 레벨이라 렌더마다 재생성되지 않음
-function GaugeView({ tension, confidence }: { tension: number; confidence: number }) {
+function GaugeView({
+  tension,
+  confidence,
+}: {
+  tension: number;
+  confidence: number;
+}) {
   const info = BAND_INFO[bandOf(tension)];
   const low = confidence < 0.5;
   const high = tension >= 66;
   return (
-    <div className={`tension-gauge${low ? ' is-low' : ''}${high ? ' is-high' : ''}`}>
+    <div
+      className={`tension-gauge${low ? " is-low" : ""}${high ? " is-high" : ""}`}
+    >
       {/* 66 이상이면 버럭 경광등이 위쪽에서 번진다 */}
       {high && <span className="tension-siren" aria-hidden="true" />}
       <div className="tension-scale">
