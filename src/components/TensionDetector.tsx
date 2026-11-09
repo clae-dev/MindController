@@ -639,7 +639,10 @@ function GaugeView({
         <span>긴장</span>
       </div>
       <div className="tension-track">
-        <div className="tension-fill" style={{ transform: `translateX(${tension - 100}%)` }}>
+        <div
+          className="tension-fill"
+          style={{ transform: `translateX(${tension - 100}%)` }}
+        >
           <span
             className="tension-fill-color"
             style={{ transform: `translateX(${100 - tension}%)` }}
@@ -652,7 +655,9 @@ function GaugeView({
         <span>/ 100</span>
       </div>
       {low && (
-        <p className="tension-lowsignal">신호가 약해요. 잠시 가만히 카메라를 바라봐 주세요</p>
+        <p className="tension-lowsignal">
+          신호가 약해요. 잠시 가만히 카메라를 바라봐 주세요
+        </p>
       )}
     </div>
   );
