@@ -467,7 +467,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </>
             )}
 
-            {(phase === 'qIntro' || phase === 'qCapture') && (
+            {(phase === "qIntro" || phase === "qCapture") && (
               <>
                 <div className="question-progress">
                   질문 {qProgress.index + 1} / {qProgress.total}
@@ -475,7 +475,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
                 <p className="question-text" key={currentQuestion}>
                   {currentQuestion}
                 </p>
-                {phase === 'qIntro' ? (
+                {phase === "qIntro" ? (
                   <div className="status-line">잠시 후 측정을 시작해요…</div>
                 ) : (
                   <>
