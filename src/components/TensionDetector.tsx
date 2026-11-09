@@ -458,10 +458,12 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </>
             )}
 
-            {phase === 'live' && (
+            {phase === "live" && (
               <>
                 <LiveGauge ref={gaugeRef} />
-                <div className="status-line">자유롭게 말하거나 가만히 있어 보세요</div>
+                <div className="status-line">
+                  자유롭게 말하거나 가만히 있어 보세요
+                </div>
               </>
             )}
 
