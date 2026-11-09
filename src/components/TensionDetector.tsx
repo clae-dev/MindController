@@ -395,10 +395,12 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </span>
               <span className="mode-text">
                 <b>자유 측정</b>
-                <small>말하거나 가만히 있는 동안 긴장도를 실시간 게이지로</small>
+                <small>
+                  말하거나 가만히 있는 동안 긴장도를 실시간 게이지로
+                </small>
               </span>
             </button>
-            <button className="mode-card" onClick={() => start('question')}>
+            <button className="mode-card" onClick={() => start("question")}>
               <span className="mode-emoji">
                 <EmotionCharacter emotion="embarrassment" size={44} orb />
               </span>
