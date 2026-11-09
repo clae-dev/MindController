@@ -481,14 +481,15 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
                   <>
                     <LiveGauge ref={gaugeRef} />
                     <div className="status-line">
-                      <span className="count-num small">{countdown}</span>초 동안 답해보세요
+                      <span className="count-num small">{countdown}</span>초
+                      동안 답해보세요
                     </div>
                   </>
                 )}
               </>
             )}
 
-            {phase === 'smileBaseline' && (
+            {phase === "smileBaseline" && (
               <>
                 <div className="countdown">
                   <span className="count-num">{countdown}</span>초
