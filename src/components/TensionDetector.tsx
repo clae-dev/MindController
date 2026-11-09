@@ -501,7 +501,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </>
             )}
 
-            {phase === 'smileCapture' && (
+            {phase === "smileCapture" && (
               <>
                 <div className="countdown">
                   <span className="count-num">{countdown}</span>초
@@ -513,8 +513,11 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </>
             )}
 
-            <button className="stop-button" onClick={phase === 'live' ? finishLive : cancel}>
-              {phase === 'live' ? '결과 보기' : '그만할래요'}
+            <button
+              className="stop-button"
+              onClick={phase === "live" ? finishLive : cancel}
+            >
+              {phase === "live" ? "결과 보기" : "그만할래요"}
             </button>
           </div>
         )}
