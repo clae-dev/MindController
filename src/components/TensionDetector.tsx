@@ -522,10 +522,13 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
           </div>
         )}
 
-        {phase === 'completed' && tensionSummary && (
+        {phase === "completed" && tensionSummary && (
           <div className="card tension-result">
             <ResultBand band={tensionSummary.band} />
-            <GaugeViewCountUp target={tensionSummary.peak} confidence={tensionSummary.confidence} />
+            <GaugeViewCountUp
+              target={tensionSummary.peak}
+              confidence={tensionSummary.confidence}
+            />
             <div className="result-rows">
               <div className="result-row">
                 <span>최고 긴장</span>
