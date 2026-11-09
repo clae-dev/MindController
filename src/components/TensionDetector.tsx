@@ -568,11 +568,18 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         {phase === "completed" && smileResult && (
           <div className="card tension-result">
             <div className="smile-hero">
-              <AnimatedEmoji emoji={SMILE_INFO[smileResult.verdict].emoji} size={72} />
-              <h2 className="result-title">{SMILE_INFO[smileResult.verdict].text}</h2>
-              <p className="emotion-caption">{SMILE_INFO[smileResult.verdict].desc}</p>
+              <AnimatedEmoji
+                emoji={SMILE_INFO[smileResult.verdict].emoji}
+                size={72}
+              />
+              <h2 className="result-title">
+                {SMILE_INFO[smileResult.verdict].text}
+              </h2>
+              <p className="emotion-caption">
+                {SMILE_INFO[smileResult.verdict].desc}
+              </p>
             </div>
-            {smileResult.verdict !== 'faint' && (
+            {smileResult.verdict !== "faint" && (
               <div className="result-rows">
                 <div className="result-row">
                   <span>진짜 웃음 점수</span>
