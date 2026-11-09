@@ -548,11 +548,11 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               </div>
             </div>
             <ConfidenceBadge confidence={tensionSummary.confidence} />
-            <ResultFooter onAgain={() => setPhase('menu')} onBack={onBack} />
+            <ResultFooter onAgain={() => setPhase("menu")} onBack={onBack} />
           </div>
         )}
 
-        {phase === 'completed' && questionResults && (
+        {phase === "completed" && questionResults && (
           <div className="card tension-result">
             <h2 className="result-title">질문별 긴장 반응</h2>
             <QuestionBars results={questionResults} />
