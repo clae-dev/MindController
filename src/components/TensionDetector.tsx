@@ -599,13 +599,13 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
           </div>
         )}
 
-        {phase === 'error' && (
+        {phase === "error" && (
           <div className="card error-state">
             <div className="hero-emoji">
               <AnimatedEmoji emoji="🥲" size={72} label="머쓱한 얼굴" />
             </div>
             <p className="error-message">{error}</p>
-            <button className="start-button" onClick={() => setPhase('menu')}>
+            <button className="start-button" onClick={() => setPhase("menu")}>
               다시 시도하기
             </button>
           </div>
