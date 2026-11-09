@@ -409,7 +409,7 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
                 <small>질문에 답하는 순간, 어떤 질문에서 흔들렸는지</small>
               </span>
             </button>
-            <button className="mode-card" onClick={() => start('smile')}>
+            <button className="mode-card" onClick={() => start("smile")}>
               <span className="mode-emoji">
                 <EmotionCharacter emotion="joy" size={44} orb />
               </span>
@@ -429,7 +429,13 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
         {measuring && (
           <div className="card analyzing-state">
             <div className="video-frame">
-              <video ref={videoRef} className="video-feed" autoPlay playsInline muted />
+              <video
+                ref={videoRef}
+                className="video-feed"
+                autoPlay
+                playsInline
+                muted
+              />
               <canvas ref={canvasRef} className="landmark-canvas" />
             </div>
 
