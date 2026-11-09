@@ -583,12 +583,19 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               <div className="result-rows">
                 <div className="result-row">
                   <span>진짜 웃음 점수</span>
-                  <b><CountUp target={smileResult.authenticity} suffix=" / 100" /></b>
+                  <b>
+                    <CountUp
+                      target={smileResult.authenticity}
+                      suffix=" / 100"
+                    />
+                  </b>
                 </div>
               </div>
             )}
-            <p className="disclaimer">눈가 근육 동반 여부로 본 재미용 추정이에요.</p>
-            <ResultFooter onAgain={() => setPhase('menu')} onBack={onBack} />
+            <p className="disclaimer">
+              눈가 근육 동반 여부로 본 재미용 추정이에요.
+            </p>
+            <ResultFooter onAgain={() => setPhase("menu")} onBack={onBack} />
           </div>
         )}
 
