@@ -532,11 +532,15 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
             <div className="result-rows">
               <div className="result-row">
                 <span>최고 긴장</span>
-                <b><CountUp target={tensionSummary.peak} /></b>
+                <b>
+                  <CountUp target={tensionSummary.peak} />
+                </b>
               </div>
               <div className="result-row">
                 <span>평균 긴장</span>
-                <b><CountUp target={tensionSummary.average} /></b>
+                <b>
+                  <CountUp target={tensionSummary.average} />
+                </b>
               </div>
               <div className="result-row">
                 <span>가장 큰 신호</span>
