@@ -439,14 +439,14 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               <canvas ref={canvasRef} className="landmark-canvas" />
             </div>
 
-            {phase === 'detecting' && (
+            {phase === "detecting" && (
               <div className="status-line">
                 <AnimatedEmoji emoji="👀" size={24} label="두리번" />
                 얼굴을 찾고 있어요… 카메라를 바라봐 주세요
               </div>
             )}
 
-            {phase === 'baseline' && (
+            {phase === "baseline" && (
               <>
                 <div className="countdown">
                   <span className="count-num">{countdown}</span>초
