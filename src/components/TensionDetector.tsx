@@ -561,11 +561,11 @@ export default function TensionDetector({ onBack }: TensionDetectorProps) {
               <br />
               거짓말 여부와는 무관한 재미용 결과랍니다.
             </p>
-            <ResultFooter onAgain={() => setPhase('menu')} onBack={onBack} />
+            <ResultFooter onAgain={() => setPhase("menu")} onBack={onBack} />
           </div>
         )}
 
-        {phase === 'completed' && smileResult && (
+        {phase === "completed" && smileResult && (
           <div className="card tension-result">
             <div className="smile-hero">
               <AnimatedEmoji emoji={SMILE_INFO[smileResult.verdict].emoji} size={72} />
