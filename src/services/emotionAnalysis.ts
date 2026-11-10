@@ -28,8 +28,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
     { text: "비 온 뒤에 땅이 굳어진다.", author: "한국 속담" },
     { text: "슬픔은 나누면 절반이 된다.", author: "한국 속담" },
     {
-      text: '눈물은 마음이 하는 청소예요.\n울어도 괜찮아요.',
-      author: '오늘의 마음',
+      text: "눈물은 마음이 하는 청소예요.\n울어도 괜찮아요.",
+      author: "오늘의 마음",
     },
   ],
   angry: [
