@@ -128,7 +128,7 @@ button {
       rgba(9, 7, 26, 0.78) 46%,
       rgba(7, 5, 22, 0.93) 100%
     ),
-    url('/hall.webp');
+    url("/hall.webp");
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat, no-repeat;
@@ -144,7 +144,7 @@ button {
         rgba(9, 7, 26, 0.8) 46%,
         rgba(7, 5, 22, 0.94) 100%
       ),
-      url('/hall-portrait.webp');
+      url("/hall-portrait.webp");
   }
 }
 
