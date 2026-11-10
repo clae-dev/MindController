@@ -266,7 +266,11 @@ button {
       rgba(255, 255, 255, 0.5),
       transparent 40%
     ),
-    radial-gradient(circle at 72% 82%, var(--glow, transparent), transparent 55%);
+    radial-gradient(
+      circle at 72% 82%,
+      var(--glow, transparent),
+      transparent 55%
+    );
   opacity: 0.65;
 }
 
