@@ -18,7 +18,7 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
       text: "행복은 향수와 같아서,\n남에게 뿌리면 자신에게도 묻는다.",
       author: "에머슨",
     },
-    { text: '기쁨은 나누면 배가 된다.', author: '한국 속담' },
+    { text: "기쁨은 나누면 배가 된다.", author: "한국 속담" },
     {
       text: '오늘의 이 웃음,\n내일의 나에게도 빌려주세요.',
       author: '오늘의 마음',
