@@ -732,9 +732,9 @@ function ConfidenceBadge({ confidence }: { confidence: number }) {
   const pct = Math.round(confidence * 100);
   const low = confidence < 0.5;
   return (
-    <p className={`confidence-badge${low ? ' is-low' : ''}`}>
-      {low ? '⚠️ 신호 신뢰도 낮음' : '신호 신뢰도'} {pct}%
-      {low && ' — 움직임이 많았어요. 가만히 다시 재면 더 정확해요'}
+    <p className={`confidence-badge${low ? " is-low" : ""}`}>
+      {low ? "⚠️ 신호 신뢰도 낮음" : "신호 신뢰도"} {pct}%
+      {low && " — 움직임이 많았어요. 가만히 다시 재면 더 정확해요"}
     </p>
   );
 }
@@ -753,7 +753,7 @@ function QuestionBars({ results }: { results: QuestionResult[] }) {
       {results.map((r, i) => {
         const isTop = r.peak === maxPeak && r.peak > 0;
         return (
-          <div className={`qbar-row${isTop ? ' is-top' : ''}`} key={i}>
+          <div className={`qbar-row${isTop ? " is-top" : ""}`} key={i}>
             <p className="qbar-question">
               {r.question}
               {isTop && <span className="qbar-flag"> 🔥 가장 흔들림</span>}
