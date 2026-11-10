@@ -710,14 +710,14 @@ const LiveGauge = forwardRef<LiveGaugeHandle>(function LiveGauge(_props, ref) {
   return <GaugeView tension={val.tension} confidence={val.confidence} />;
 });
 
-function ResultBand({ band }: { band: TensionSummary['band'] }) {
+function ResultBand({ band }: { band: TensionSummary["band"] }) {
   const info = BAND_INFO[band];
   return (
     <div className="result-band">
       <EmotionCharacter
         emotion={info.character}
         size={84}
-        large={info.character === 'anger'}
+        large={info.character === "anger"}
         orb
         label={info.text}
       />
