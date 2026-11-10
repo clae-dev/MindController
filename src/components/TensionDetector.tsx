@@ -759,7 +759,10 @@ function QuestionBars({ results }: { results: QuestionResult[] }) {
               {isTop && <span className="qbar-flag"> 🔥 가장 흔들림</span>}
             </p>
             <div className="qbar-track">
-              <div className="qbar-fill" style={{ width: shown ? `${r.peak}%` : '0%' }} />
+              <div
+                className="qbar-fill"
+                style={{ width: shown ? `${r.peak}%` : "0%" }}
+              />
             </div>
             <span className="qbar-value">{r.peak}</span>
           </div>
@@ -769,7 +772,13 @@ function QuestionBars({ results }: { results: QuestionResult[] }) {
   );
 }
 
-function ResultFooter({ onAgain, onBack }: { onAgain: () => void; onBack: () => void }) {
+function ResultFooter({
+  onAgain,
+  onBack,
+}: {
+  onAgain: () => void;
+  onBack: () => void;
+}) {
   return (
     <>
       <button className="start-button" onClick={onAgain}>
