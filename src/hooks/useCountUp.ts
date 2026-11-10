@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 /**
  * 0에서 target까지 부드럽게 카운트업하는 값. 결과 숫자가 또르륵 차오르는 연출용.
