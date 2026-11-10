@@ -15,8 +15,8 @@ export const EMOTION_NAMES: Record<string, string> = {
 const EMOTION_QUOTES: Record<string, Quote[]> = {
   happy: [
     {
-      text: '행복은 향수와 같아서,\n남에게 뿌리면 자신에게도 묻는다.',
-      author: '에머슨',
+      text: "행복은 향수와 같아서,\n남에게 뿌리면 자신에게도 묻는다.",
+      author: "에머슨",
     },
     { text: '기쁨은 나누면 배가 된다.', author: '한국 속담' },
     {
