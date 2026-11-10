@@ -22,7 +22,7 @@ const LAST_KEY = "mc-last-tension-questions-v1";
 export function pickQuestions(count: number): string[] {
   let lastUsed: string[] = [];
   try {
-    lastUsed = JSON.parse(localStorage.getItem(LAST_KEY) ?? '[]');
+    lastUsed = JSON.parse(localStorage.getItem(LAST_KEY) ?? "[]");
   } catch {
     lastUsed = [];
   }
