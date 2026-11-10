@@ -1,14 +1,14 @@
-import type { EmotionScores, Quote } from '../types/index';
+import type { EmotionScores, Quote } from "../types/index";
 
 // 감정 키 → 한국어 이름 (감정 분포 차트 등에서 사용)
 export const EMOTION_NAMES: Record<string, string> = {
-  happy: '행복',
-  sad: '슬픔',
-  angry: '분노',
-  surprised: '놀람',
-  neutral: '평온',
-  disgusted: '불쾌',
-  fearful: '불안',
+  happy: "행복",
+  sad: "슬픔",
+  angry: "분노",
+  surprised: "놀람",
+  neutral: "평온",
+  disgusted: "불쾌",
+  fearful: "불안",
 };
 
 // 주요 감정별 한마디 — 스트레스 수준 풀과 합쳐져 후보로 사용됨
