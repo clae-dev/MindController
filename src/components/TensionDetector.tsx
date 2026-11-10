@@ -676,7 +676,13 @@ function CountUp({ target, suffix }: { target: number; suffix?: string }) {
 }
 
 // 결과 게이지도 자체적으로 카운트업 — 부모가 아니라 이 컴포넌트만 프레임마다 리렌더
-function GaugeViewCountUp({ target, confidence }: { target: number; confidence: number }) {
+function GaugeViewCountUp({
+  target,
+  confidence,
+}: {
+  target: number;
+  confidence: number;
+}) {
   const tension = useCountUp(target);
   return <GaugeView tension={tension} confidence={confidence} />;
 }
@@ -694,7 +700,7 @@ const LiveGauge = forwardRef<LiveGaugeHandle>(function LiveGauge(_props, ref) {
     () => ({
       set: (tension: number, confidence: number) =>
         setVal((prev) =>
-          prev.tension === tension && (prev.confidence < 0.5) === (confidence < 0.5)
+          prev.tension === tension && prev.confidence < 0.5 === confidence < 0.5
             ? prev
             : { tension, confidence }
         ),
