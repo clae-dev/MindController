@@ -20,8 +20,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
     },
     { text: "기쁨은 나누면 배가 된다.", author: "한국 속담" },
     {
-      text: '오늘의 이 웃음,\n내일의 나에게도 빌려주세요.',
-      author: '오늘의 마음',
+      text: "오늘의 이 웃음,\n내일의 나에게도 빌려주세요.",
+      author: "오늘의 마음",
     },
   ],
   sad: [
