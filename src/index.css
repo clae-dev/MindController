@@ -150,7 +150,7 @@ button {
 
 /* 위에서 내려오는 빛줄기 — 아주 느리게 숨쉰다 */
 .hall-scene::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -209,7 +209,7 @@ button {
 }
 
 .emotion-character.is-orb::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   border-radius: 50%;
