@@ -702,10 +702,10 @@ const LiveGauge = forwardRef<LiveGaugeHandle>(function LiveGauge(_props, ref) {
         setVal((prev) =>
           prev.tension === tension && prev.confidence < 0.5 === confidence < 0.5
             ? prev
-            : { tension, confidence }
+            : { tension, confidence },
         ),
     }),
-    []
+    [],
   );
   return <GaugeView tension={val.tension} confidence={val.confidence} />;
 });
