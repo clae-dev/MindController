@@ -34,8 +34,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
   ],
   angry: [
     {
-      text: '화가 날 때는 열을 세라.\n그래도 화가 나면 백을 세라.',
-      author: '토머스 제퍼슨',
+      text: "화가 날 때는 열을 세라.\n그래도 화가 나면 백을 세라.",
+      author: "토머스 제퍼슨",
     },
     {
       text: '분노는 바람과 같아요.\n지나가게 두면 고요가 와요.',
