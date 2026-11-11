@@ -59,8 +59,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
   ],
   disgusted: [
     {
-      text: '진흙탕을 지나도\n연꽃은 더러워지지 않는다.',
-      author: '불교 격언',
+      text: "진흙탕을 지나도\n연꽃은 더러워지지 않는다.",
+      author: "불교 격언",
     },
     {
       text: '불쾌한 일은 빨리 흘려보내는 게\n이기는 거예요.',
