@@ -50,8 +50,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
     },
   ],
   neutral: [
-    { text: '고요한 물이 깊다.', author: '한국 속담' },
-    { text: '만족할 줄 아는 사람이 부자다.', author: '노자' },
+    { text: "고요한 물이 깊다.", author: "한국 속담" },
+    { text: "만족할 줄 아는 사람이 부자다.", author: "노자" },
     {
       text: '잔잔한 오늘 하루도\n충분히 잘 살아낸 하루예요.',
       author: '오늘의 마음',
