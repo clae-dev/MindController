@@ -69,8 +69,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
   ],
   fearful: [
     {
-      text: '용기란 두려움이 없는 것이 아니라,\n두려움을 이겨내는 것이다.',
-      author: '넬슨 만델라',
+      text: "용기란 두려움이 없는 것이 아니라,\n두려움을 이겨내는 것이다.",
+      author: "넬슨 만델라",
     },
     {
       text: '걱정거리의 대부분은\n실제로 일어나지 않는다.',
