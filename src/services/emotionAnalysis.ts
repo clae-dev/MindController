@@ -43,7 +43,7 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
     },
   ],
   surprised: [
-    { text: '경이로움은 지혜의 시작이다.', author: '소크라테스' },
+    { text: "경이로움은 지혜의 시작이다.", author: "소크라테스" },
     {
       text: '예상 밖의 일들이\n인생을 재미있게 만들어요.',
       author: '오늘의 마음',
