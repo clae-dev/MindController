@@ -83,9 +83,9 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
 // 감정별 표정 묘사 — [강함(60+), 보통(30+), 옅음] 3단계
 const EXPRESSION_LABELS: Record<string, [string, string, string]> = {
   happy: [
-    '환한 미소가 가득한 얼굴',
-    '잔잔한 미소가 머무는 얼굴',
-    '옅은 미소가 스치는 얼굴',
+    "환한 미소가 가득한 얼굴",
+    "잔잔한 미소가 머무는 얼굴",
+    "옅은 미소가 스치는 얼굴",
   ],
   sad: [
     '슬픔이 짙게 배어 있는 표정',
