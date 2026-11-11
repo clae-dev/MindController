@@ -63,8 +63,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
       author: "불교 격언",
     },
     {
-      text: '불쾌한 일은 빨리 흘려보내는 게\n이기는 거예요.',
-      author: '오늘의 마음',
+      text: "불쾌한 일은 빨리 흘려보내는 게\n이기는 거예요.",
+      author: "오늘의 마음",
     },
   ],
   fearful: [
