@@ -73,8 +73,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
       author: "넬슨 만델라",
     },
     {
-      text: '걱정거리의 대부분은\n실제로 일어나지 않는다.',
-      author: '어니 젤린스키',
+      text: "걱정거리의 대부분은\n실제로 일어나지 않는다.",
+      author: "어니 젤린스키",
     },
     { text: '두려움은 다가가면 작아져요.', author: '오늘의 마음' },
   ],
