@@ -38,8 +38,8 @@ const EMOTION_QUOTES: Record<string, Quote[]> = {
       author: "토머스 제퍼슨",
     },
     {
-      text: '분노는 바람과 같아요.\n지나가게 두면 고요가 와요.',
-      author: '오늘의 마음',
+      text: "분노는 바람과 같아요.\n지나가게 두면 고요가 와요.",
+      author: "오늘의 마음",
     },
   ],
   surprised: [
