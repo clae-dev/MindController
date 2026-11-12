@@ -233,7 +233,7 @@ export class EmotionAnalysisService {
       // 실제 구현에서는 Naver API 호출
       return this.analyzeWithKeywords(text);
     } catch (error) {
-      console.error('Failed to analyze emotion:', error);
+      console.error("Failed to analyze emotion:", error);
       return {
         emotion: 'neutral',
         keyword: '분석 오류',
