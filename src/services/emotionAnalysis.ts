@@ -110,11 +110,10 @@ const EXPRESSION_LABELS: Record<string, [string, string, string]> = {
 // 스트레스 수준별 응원 문구 · 명언 (한국 명언, 드라마 대사, 속담, 해외 명언 혼합)
 const QUOTES: Record<"low" | "medium" | "high", Quote[]> = {
   low: [
-    { text: '행복은 습관이다. 그것을 몸에 지니라.', author: '엘버트 허버드' },
-    { text: '오늘이라는 날은 두 번 다시 오지 않는다.', author: '단테' },
-    { text: '웃음은 마음의 조깅이다.', author: '노먼 커즌스' },
-    { text: '작은 것에 감사하는 사람이 큰 행복을 얻는다.', author: '괴테' },
-    { text: '지금의 평온함을 오래 기억해 두세요.\n당신이 만든 풍경이에요.', author: '오늘의 마음' },
+    { text: "행복은 습관이다. 그것을 몸에 지니라.", author: "엘버트 허버드" },
+    { text: "오늘이라는 날은 두 번 다시 오지 않는다.", author: "단테" },
+    { text: "웃음은 마음의 조깅이다.", author: "노먼 커즌스" },
+    { text: "작은 것에 감사하는 사람이 큰 행복을 얻는다.", author: "괴테" },
     {
       text: '행복은 결코 많고 큰 데만 있는 것이 아니다.\n작은 것에도 고마워하고 만족할 줄 안다면\n행복한 사람이다.',
       author: '법정 스님',
