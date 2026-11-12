@@ -108,7 +108,7 @@ const EXPRESSION_LABELS: Record<string, [string, string, string]> = {
 };
 
 // 스트레스 수준별 응원 문구 · 명언 (한국 명언, 드라마 대사, 속담, 해외 명언 혼합)
-const QUOTES: Record<'low' | 'medium' | 'high', Quote[]> = {
+const QUOTES: Record<"low" | "medium" | "high", Quote[]> = {
   low: [
     { text: '행복은 습관이다. 그것을 몸에 지니라.', author: '엘버트 허버드' },
     { text: '오늘이라는 날은 두 번 다시 오지 않는다.', author: '단테' },
