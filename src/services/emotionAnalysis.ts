@@ -186,8 +186,8 @@ const QUOTES: Record<"low" | "medium" | "high", Quote[]> = {
       author: "공자",
     },
     {
-      text: '어떻게든 버텨라.\n버틴다는 것은 완생으로 나아간다는 것이니까.',
-      author: '드라마 〈미생〉',
+      text: "오늘 많이 힘들었다는 건,\n그만큼 버텨냈다는 뜻이에요.",
+      author: "오늘의 마음",
     },
     { text: '신에게는 아직\n열두 척의 배가 남아 있습니다.', author: '이순신' },
     { text: '겨울이 오면, 봄이 멀지 않으리.', author: '셸리' },
