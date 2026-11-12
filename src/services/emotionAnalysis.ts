@@ -222,8 +222,8 @@ export class EmotionAnalysisService {
   }> {
     if (!text.trim()) {
       return {
-        emotion: 'neutral',
-        keyword: '특별한 감정 없음',
+        emotion: "neutral",
+        keyword: "특별한 감정 없음",
         confidence: 0,
       };
     }
