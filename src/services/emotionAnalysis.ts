@@ -98,10 +98,11 @@ const EXPRESSION_LABELS: Record<string, [string, string, string]> = {
     "살짝 놀란 듯한 표정",
     "호기심이 어린 표정",
   ],
-  surprised: [
-    '눈이 동그래진 놀란 표정',
-    '살짝 놀란 듯한 표정',
-    '호기심이 어린 표정',
+  disgusted: ["잔뜩 찌푸린 표정", "살짝 찌푸린 표정", "미묘하게 일그러진 표정"],
+  fearful: [
+    "불안이 가득한 표정",
+    "긴장이 어린 표정",
+    "옅은 긴장이 스치는 표정",
   ],
   disgusted: [
     '잔뜩 찌푸린 표정',
