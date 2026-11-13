@@ -306,7 +306,7 @@ export class EmotionAnalysisService {
 
     // 두 번째로 강한 감정 (평온 제외)이 충분히 보이면 함께 언급
     const secondary = (Object.entries(scores) as [string, number][])
-      .filter(([key]) => key !== primaryEmotion && key !== 'neutral')
+      .filter(([key]) => key !== primaryEmotion && key !== "neutral")
       .sort((a, b) => b[1] - a[1])[0];
 
     const detail =
