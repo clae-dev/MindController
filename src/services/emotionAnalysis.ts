@@ -235,8 +235,8 @@ export class EmotionAnalysisService {
     } catch (error) {
       console.error("Failed to analyze emotion:", error);
       return {
-        emotion: 'neutral',
-        keyword: '분석 오류',
+        emotion: "neutral",
+        keyword: "분석 오류",
         confidence: 0,
       };
     }
