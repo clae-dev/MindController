@@ -328,7 +328,8 @@ export class EmotionAnalysisService {
     const sentimentStress = this.getSentimentStress(textSentiment);
 
     // 가중치 적용
-    const totalStress = (emotionStress * 0.3 + voiceStress * 0.4 + sentimentStress * 0.3);
+    const totalStress =
+      emotionStress * 0.3 + voiceStress * 0.4 + sentimentStress * 0.3;
     return Math.min(Math.max(totalStress, 0), 100);
   }
 
