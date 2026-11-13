@@ -320,7 +320,7 @@ export class EmotionAnalysisService {
   calculateStressFromAnalysis(
     emotionScores: Record<string, number>,
     voiceTone: Record<string, number>,
-    textSentiment: { emotion: string; confidence: number }
+    textSentiment: { emotion: string; confidence: number },
   ): number {
     // 여러 지표로 스트레스 지수 계산
     const emotionStress = this.getEmotionStress(emotionScores);
