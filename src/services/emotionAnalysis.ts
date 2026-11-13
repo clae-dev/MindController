@@ -258,8 +258,8 @@ export class EmotionAnalysisService {
     };
 
     let maxScore = 0;
-    let primaryEmotion = 'neutral';
-    let detectedKeyword = '';
+    let primaryEmotion = "neutral";
+    let detectedKeyword = "";
 
     for (const [emotion, keywords] of Object.entries(emotionKeywords)) {
       for (const keyword of keywords) {
