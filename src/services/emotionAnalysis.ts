@@ -297,7 +297,7 @@ export class EmotionAnalysisService {
   // 주요 감정의 강도와 보조 감정을 반영한 표정 묘사
   describeEmotion(
     scores: EmotionScores,
-    primaryEmotion: string
+    primaryEmotion: string,
   ): { label: string; detail: string } {
     const score = scores[primaryEmotion as keyof EmotionScores] ?? 0;
     const labels = EXPRESSION_LABELS[primaryEmotion] ?? EXPRESSION_LABELS.neutral;
