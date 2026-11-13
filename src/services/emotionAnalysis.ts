@@ -312,7 +312,7 @@ export class EmotionAnalysisService {
     const detail =
       secondary && secondary[1] >= 15
         ? `${EMOTION_NAMES[secondary[0]]}의 기색도 살짝 함께 보였어요`
-        : '5초 동안 가장 또렷하게 읽힌 표정이에요';
+        : "5초 동안 가장 또렷하게 읽힌 표정이에요";
 
     return { label, detail };
   }
