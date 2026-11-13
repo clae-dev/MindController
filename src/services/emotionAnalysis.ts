@@ -300,7 +300,8 @@ export class EmotionAnalysisService {
     primaryEmotion: string,
   ): { label: string; detail: string } {
     const score = scores[primaryEmotion as keyof EmotionScores] ?? 0;
-    const labels = EXPRESSION_LABELS[primaryEmotion] ?? EXPRESSION_LABELS.neutral;
+    const labels =
+      EXPRESSION_LABELS[primaryEmotion] ?? EXPRESSION_LABELS.neutral;
     const label = score >= 60 ? labels[0] : score >= 30 ? labels[1] : labels[2];
 
     // 두 번째로 강한 감정 (평온 제외)이 충분히 보이면 함께 언급
