@@ -355,8 +355,11 @@ export class EmotionAnalysisService {
   }
 
   // 스트레스 수준 풀 + 주요 감정 풀을 합쳐 랜덤 선택, 직전 문구는 반복 제외
-  getQuote(level: 'low' | 'medium' | 'high', primaryEmotion?: string): Quote {
-    const pool = [...QUOTES[level], ...(EMOTION_QUOTES[primaryEmotion ?? ''] ?? [])];
+  getQuote(level: "low" | "medium" | "high", primaryEmotion?: string): Quote {
+    const pool = [
+      ...QUOTES[level],
+      ...(EMOTION_QUOTES[primaryEmotion ?? ""] ?? []),
+    ];
 
     let lastText: string | null = null;
     try {
