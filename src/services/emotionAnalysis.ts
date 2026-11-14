@@ -344,8 +344,11 @@ export class EmotionAnalysisService {
     return Math.min(totalStress / stressEmotions.length, 100);
   }
 
-  private getSentimentStress(sentiment: { emotion: string; confidence: number }): number {
-    const negativeEmotions = ['sad', 'angry', 'fearful', 'disgusted'];
+  private getSentimentStress(sentiment: {
+    emotion: string;
+    confidence: number;
+  }): number {
+    const negativeEmotions = ["sad", "angry", "fearful", "disgusted"];
     const isNegative = negativeEmotions.includes(sentiment.emotion);
 
     return isNegative ? sentiment.confidence : 0;
