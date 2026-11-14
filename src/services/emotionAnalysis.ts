@@ -334,7 +334,7 @@ export class EmotionAnalysisService {
   }
 
   private getEmotionStress(scores: Record<string, number>): number {
-    const stressEmotions = ['sad', 'angry', 'fearful', 'disgusted'];
+    const stressEmotions = ["sad", "angry", "fearful", "disgusted"];
     let totalStress = 0;
 
     for (const emotion of stressEmotions) {
