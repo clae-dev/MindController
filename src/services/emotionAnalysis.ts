@@ -363,7 +363,7 @@ export class EmotionAnalysisService {
 
     let lastText: string | null = null;
     try {
-      lastText = localStorage.getItem('mc-last-quote-v1');
+      lastText = localStorage.getItem("mc-last-quote-v1");
     } catch {
       // localStorage 불가 환경 — 반복 제외 없이 동작
     }
