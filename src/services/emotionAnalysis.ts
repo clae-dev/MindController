@@ -369,10 +369,12 @@ export class EmotionAnalysisService {
     }
 
     const candidates = pool.filter((q) => q.text !== lastText);
-    const picked =
-      (candidates.length > 0 ? candidates : pool)[
-        Math.floor(Math.random() * (candidates.length > 0 ? candidates.length : pool.length))
-      ];
+    const picked = (candidates.length > 0 ? candidates : pool)[
+      Math.floor(
+        Math.random() *
+          (candidates.length > 0 ? candidates.length : pool.length),
+      )
+    ];
 
     try {
       localStorage.setItem('mc-last-quote-v1', picked.text);
