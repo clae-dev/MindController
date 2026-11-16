@@ -93,7 +93,7 @@ class WorkerBackend implements Backend {
         this.loadResolve?.(msg.delegate);
         this.loadResolve = this.loadReject = null;
         break;
-      case 'load-error':
+      case "load-error":
         this.loadReject?.(new Error(msg.message));
         this.loadResolve = this.loadReject = null;
         break;
