@@ -143,7 +143,10 @@ class WorkerBackend implements Backend {
     this.video = video;
     // 오버레이를 끈 경우 transferControlToOffscreen 자체를 하지 않는다 (요소당 1회만 가능)
     const offscreen = canvas ? canvas.transferControlToOffscreen() : null;
-    this.post({ type: 'bind', canvas: offscreen }, offscreen ? [offscreen] : []);
+    this.post(
+      { type: "bind", canvas: offscreen },
+      offscreen ? [offscreen] : [],
+    );
   }
 
   detect(): Promise<FaceFrame | null> {
