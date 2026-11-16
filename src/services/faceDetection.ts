@@ -164,8 +164,8 @@ class WorkerBackend implements Backend {
         new Promise<FaceFrame | null>((resolve, reject) => {
           const id = this.nextId++;
           this.pending.set(id, { resolve, reject });
-          this.post({ type: 'detect', id, bitmap, w, h }, [bitmap]);
-        })
+          this.post({ type: "detect", id, bitmap, w, h }, [bitmap]);
+        }),
     );
   }
 
