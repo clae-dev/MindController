@@ -97,7 +97,7 @@ class WorkerBackend implements Backend {
         this.loadReject?.(new Error(msg.message));
         this.loadResolve = this.loadReject = null;
         break;
-      case 'detect-result': {
+      case "detect-result": {
         const p = this.pending.get(msg.id);
         if (p) {
           this.pending.delete(msg.id);
