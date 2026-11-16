@@ -195,7 +195,7 @@ class MainBackend implements Backend {
   private createLandmarker(
     FaceLandmarkerCls: typeof FaceLandmarker,
     fileset: Awaited<ReturnType<typeof FilesetResolver.forVisionTasks>>,
-    delegate: ActiveDelegate
+    delegate: ActiveDelegate,
   ): Promise<FaceLandmarker> {
     return FaceLandmarkerCls.createFromOptions(fileset, {
       baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate },
