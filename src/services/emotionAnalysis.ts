@@ -387,7 +387,7 @@ export class EmotionAnalysisService {
   // 문장 사이 줄바꿈(\n)은 결과 화면에서 white-space: pre-line으로 표시됨
   getRecommendation(stressIndex: number, _emotion: string): string {
     if (stressIndex < 33) {
-      return '현재 상태가 양호합니다.\n긍정적인 마음으로 하루를 보내세요! 😊';
+      return "현재 상태가 양호합니다.\n긍정적인 마음으로 하루를 보내세요! 😊";
     } else if (stressIndex < 66) {
       return '약간의 스트레스가 있습니다.\n깊은 숨을 쉬고 휴식을 취해보세요. 🧘‍♀️';
     } else {
