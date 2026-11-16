@@ -102,7 +102,12 @@ class WorkerBackend implements Backend {
         if (p) {
           this.pending.delete(msg.id);
           if (msg.sample) {
-            heartRateService.addSample(msg.sample.r, msg.sample.g, msg.sample.b, performance.now());
+            heartRateService.addSample(
+              msg.sample.r,
+              msg.sample.g,
+              msg.sample.b,
+              performance.now(),
+            );
           }
           p.resolve(msg.frame);
         }
