@@ -132,7 +132,7 @@ class WorkerBackend implements Backend {
       }
       this.loadResolve = resolve;
       this.loadReject = reject;
-      this.post({ type: 'load', delegate });
+      this.post({ type: "load", delegate });
     });
   }
 
