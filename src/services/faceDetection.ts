@@ -171,7 +171,8 @@ class WorkerBackend implements Backend {
 
   unbind(): void {
     this.video = null;
-    for (const { reject } of this.pending.values()) reject(new Error('unbound'));
+    for (const { reject } of this.pending.values())
+      reject(new Error("unbound"));
     this.pending.clear();
     this.post({ type: 'unbind' });
   }
