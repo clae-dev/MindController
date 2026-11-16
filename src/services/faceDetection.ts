@@ -1,6 +1,10 @@
-import type { Delegate, EmotionScores, FaceFrame } from '../types/index';
-import type { FaceLandmarker, FilesetResolver } from '@mediapipe/tasks-vision';
-import type { ActiveDelegate, WorkerIn, WorkerOut } from './faceDetection.worker';
+import type { Delegate, EmotionScores, FaceFrame } from "../types/index";
+import type { FaceLandmarker, FilesetResolver } from "@mediapipe/tasks-vision";
+import type {
+  ActiveDelegate,
+  WorkerIn,
+  WorkerOut,
+} from "./faceDetection.worker";
 // `?worker` import: 프로덕션 빌드에서 Vite가 **클래식 워커**(iife)로 생성한다.
 // MediaPipe는 워커에서 WASM 로더를 importScripts로 불러오는데, 모듈 워커에선 importScripts가
 // 금지돼 "ModuleFactory not set"으로 실패하고 메인 스레드로 폴백돼 왔다. 개발 서버(dev)는
