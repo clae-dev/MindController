@@ -36,7 +36,10 @@ interface Backend {
   // 요청한 위임으로 초기화하고 실제 활성화된 위임을 반환
   load(delegate: Delegate): Promise<ActiveDelegate>;
   // canvas가 null이면 랜드마크 오버레이를 그리지 않는다
-  bind(video: HTMLVideoElement, canvas: HTMLCanvasElement | null): Promise<void>;
+  bind(
+    video: HTMLVideoElement,
+    canvas: HTMLCanvasElement | null,
+  ): Promise<void>;
   detect(): Promise<FaceFrame | null>;
   unbind(): void;
 }
