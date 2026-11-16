@@ -45,11 +45,11 @@ interface Backend {
 }
 
 const workerSupported = (): boolean =>
-  typeof Worker !== 'undefined' &&
-  typeof OffscreenCanvas !== 'undefined' &&
-  typeof createImageBitmap === 'function' &&
-  typeof HTMLCanvasElement !== 'undefined' &&
-  typeof HTMLCanvasElement.prototype.transferControlToOffscreen === 'function';
+  typeof Worker !== "undefined" &&
+  typeof OffscreenCanvas !== "undefined" &&
+  typeof createImageBitmap === "function" &&
+  typeof HTMLCanvasElement !== "undefined" &&
+  typeof HTMLCanvasElement.prototype.transferControlToOffscreen === "function";
 
 // ─── 워커 백엔드 ────────────────────────────────────────────────────────────
 class WorkerBackend implements Backend {
