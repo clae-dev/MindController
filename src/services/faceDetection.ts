@@ -9,11 +9,16 @@ import type {
 // MediaPipe는 워커에서 WASM 로더를 importScripts로 불러오는데, 모듈 워커에선 importScripts가
 // 금지돼 "ModuleFactory not set"으로 실패하고 메인 스레드로 폴백돼 왔다. 개발 서버(dev)는
 // 워커를 항상 모듈로 서빙하므로 dev에서만 폴백되고, 빌드 결과에선 워커 경로가 정상 동작한다.
-import FaceWorker from './faceDetection.worker?worker';
-import { heartRateService } from './heartRate';
-import { buildFrame, getPrimaryEmotion, OVERLAY_SCALE, type Point } from './faceLandmarkerCore';
-import { perfProfile } from '../utils/tvMode';
-import { perfStats, recordDetect, recordError } from '../utils/perfStats';
+import FaceWorker from "./faceDetection.worker?worker";
+import { heartRateService } from "./heartRate";
+import {
+  buildFrame,
+  getPrimaryEmotion,
+  OVERLAY_SCALE,
+  type Point,
+} from "./faceLandmarkerCore";
+import { perfProfile } from "../utils/tvMode";
+import { perfStats, recordDetect, recordError } from "../utils/perfStats";
 
 /**
  * 얼굴 감지 진입점 — 가능하면 Web Worker + OffscreenCanvas에서 추론/드로잉/ROI 샘플링을
