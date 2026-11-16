@@ -391,7 +391,7 @@ export class EmotionAnalysisService {
     } else if (stressIndex < 66) {
       return "약간의 스트레스가 있습니다.\n깊은 숨을 쉬고 휴식을 취해보세요. 🧘‍♀️";
     } else {
-      return '높은 스트레스 상태입니다.\n전문가의 도움을 고려해보세요. 💬';
+      return "높은 스트레스 상태입니다.\n전문가의 도움을 고려해보세요. 💬";
     }
   }
 }
