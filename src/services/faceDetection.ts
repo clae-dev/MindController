@@ -89,7 +89,7 @@ class WorkerBackend implements Backend {
 
   private onMessage(msg: WorkerOut): void {
     switch (msg.type) {
-      case 'loaded':
+      case "loaded":
         this.loadResolve?.(msg.delegate);
         this.loadResolve = this.loadReject = null;
         break;
