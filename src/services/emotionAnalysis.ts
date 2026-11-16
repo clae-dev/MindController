@@ -377,7 +377,7 @@ export class EmotionAnalysisService {
     ];
 
     try {
-      localStorage.setItem('mc-last-quote-v1', picked.text);
+      localStorage.setItem("mc-last-quote-v1", picked.text);
     } catch {
       // 저장 실패는 무시
     }
