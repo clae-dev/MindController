@@ -212,7 +212,9 @@ class MainBackend implements Backend {
       await img.decode();
       const result = this.landmarker!.detectForVideo(img, performance.now());
       if (!result.faceLandmarks || result.faceLandmarks.length === 0) {
-        console.warn('Warmup image had no detectable face; first live detection may be slow');
+        console.warn(
+          "Warmup image had no detectable face; first live detection may be slow",
+        );
       }
     } catch (error) {
       console.warn('Face detection warmup failed:', error);
