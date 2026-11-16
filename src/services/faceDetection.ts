@@ -113,7 +113,7 @@ class WorkerBackend implements Backend {
         }
         break;
       }
-      case 'detect-error': {
+      case "detect-error": {
         const p = this.pending.get(msg.id);
         if (p) {
           this.pending.delete(msg.id);
