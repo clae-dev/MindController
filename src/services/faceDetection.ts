@@ -208,7 +208,7 @@ class MainBackend implements Backend {
   private async warmup(): Promise<void> {
     try {
       const img = new Image();
-      img.src = '/warmup-face.jpg';
+      img.src = "/warmup-face.jpg";
       await img.decode();
       const result = this.landmarker!.detectForVideo(img, performance.now());
       if (!result.faceLandmarks || result.faceLandmarks.length === 0) {
