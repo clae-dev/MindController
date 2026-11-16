@@ -67,7 +67,8 @@ class WorkerBackend implements Backend {
 
   constructor() {
     this.worker = new FaceWorker();
-    this.worker.onmessage = (e: MessageEvent<WorkerOut>) => this.onMessage(e.data);
+    this.worker.onmessage = (e: MessageEvent<WorkerOut>) =>
+      this.onMessage(e.data);
     this.worker.onerror = (e) => {
       // 초기화 중이면 로드 실패로 전파, 그 외에는 진행 중 detect를 모두 거부
       const err = new Error(`worker error: ${e.message}`);
