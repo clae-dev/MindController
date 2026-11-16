@@ -136,7 +136,10 @@ class WorkerBackend implements Backend {
     });
   }
 
-  async bind(video: HTMLVideoElement, canvas: HTMLCanvasElement | null): Promise<void> {
+  async bind(
+    video: HTMLVideoElement,
+    canvas: HTMLCanvasElement | null,
+  ): Promise<void> {
     this.video = video;
     // 오버레이를 끈 경우 transferControlToOffscreen 자체를 하지 않는다 (요소당 1회만 가능)
     const offscreen = canvas ? canvas.transferControlToOffscreen() : null;
