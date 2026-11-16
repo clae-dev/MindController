@@ -174,7 +174,7 @@ class WorkerBackend implements Backend {
     for (const { reject } of this.pending.values())
       reject(new Error("unbound"));
     this.pending.clear();
-    this.post({ type: 'unbind' });
+    this.post({ type: "unbind" });
   }
 
   dispose(): void {
