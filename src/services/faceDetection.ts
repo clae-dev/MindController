@@ -56,7 +56,10 @@ class WorkerBackend implements Backend {
   private worker: Worker;
   private video: HTMLVideoElement | null = null;
   private nextId = 1;
-  private pending = new Map<number, { resolve: (f: FaceFrame | null) => void; reject: (e: unknown) => void }>();
+  private pending = new Map<
+    number,
+    { resolve: (f: FaceFrame | null) => void; reject: (e: unknown) => void }
+  >();
   private loadResolve: ((d: ActiveDelegate) => void) | null = null;
   private loadReject: ((e: unknown) => void) | null = null;
   // load() 호출 전에 워커가 죽은 경우(모듈 평가 에러 등)를 기억해 즉시 reject
