@@ -198,8 +198,8 @@ class MainBackend implements Backend {
     delegate: ActiveDelegate,
   ): Promise<FaceLandmarker> {
     return FaceLandmarkerCls.createFromOptions(fileset, {
-      baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate },
-      runningMode: 'VIDEO',
+      baseOptions: { modelAssetPath: "/models/face_landmarker.task", delegate },
+      runningMode: "VIDEO",
       numFaces: 1,
       outputFaceBlendshapes: true,
     });
