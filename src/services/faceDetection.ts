@@ -251,7 +251,10 @@ class MainBackend implements Backend {
     return active;
   }
 
-  async bind(video: HTMLVideoElement, canvas: HTMLCanvasElement | null): Promise<void> {
+  async bind(
+    video: HTMLVideoElement,
+    canvas: HTMLCanvasElement | null,
+  ): Promise<void> {
     this.video = video;
     this.canvas = canvas;
     this.canvasCtx = canvas ? canvas.getContext('2d') : null;
