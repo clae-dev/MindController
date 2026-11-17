@@ -241,7 +241,11 @@ class MainBackend implements Backend {
       }
     }
     if (!this.landmarker) {
-      this.landmarker = await this.createLandmarker(FaceLandmarker, fileset, 'CPU');
+      this.landmarker = await this.createLandmarker(
+        FaceLandmarker,
+        fileset,
+        "CPU",
+      );
     }
     await this.warmup();
     return active;
