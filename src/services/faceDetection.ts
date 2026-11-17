@@ -237,7 +237,7 @@ class MainBackend implements Backend {
         );
         active = "GPU";
       } catch (error) {
-        console.warn('GPU delegate failed, falling back to CPU:', error);
+        console.warn("GPU delegate failed, falling back to CPU:", error);
       }
     }
     if (!this.landmarker) {
