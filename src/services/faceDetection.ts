@@ -356,7 +356,10 @@ export class FaceDetectionService {
         console.log(`Face landmarker ready (worker, ${delegate})`);
         return;
       } catch (error) {
-        console.warn('Worker backend unavailable, falling back to main thread:', error);
+        console.warn(
+          "Worker backend unavailable, falling back to main thread:",
+          error,
+        );
         recordError(error);
         backend.dispose();
         this.backend = null;
