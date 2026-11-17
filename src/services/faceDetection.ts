@@ -282,7 +282,7 @@ class MainBackend implements Backend {
     }
     if (!video.videoWidth || video.readyState < 2) return Promise.resolve(null);
     const sctx = this.ensureSampleCtx();
-    if (!sctx) throw new Error('Cannot get sample context');
+    if (!sctx) throw new Error("Cannot get sample context");
 
     const w = video.videoWidth;
     const h = video.videoHeight;
