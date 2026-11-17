@@ -351,7 +351,7 @@ export class FaceDetectionService {
       try {
         const delegate = await backend.load(perfProfile.delegate);
         this.backend = backend;
-        perfStats.backend = 'worker';
+        perfStats.backend = "worker";
         perfStats.delegate = delegate;
         console.log(`Face landmarker ready (worker, ${delegate})`);
         return;
