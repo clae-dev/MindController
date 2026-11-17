@@ -311,7 +311,12 @@ class MainBackend implements Backend {
     });
     this.lastGaze = out.gaze;
     if (out.sample) {
-      heartRateService.addSample(out.sample.r, out.sample.g, out.sample.b, performance.now());
+      heartRateService.addSample(
+        out.sample.r,
+        out.sample.g,
+        out.sample.b,
+        performance.now(),
+      );
     }
     return Promise.resolve(out.frame);
   }
