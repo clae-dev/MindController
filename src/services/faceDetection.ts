@@ -217,7 +217,7 @@ class MainBackend implements Backend {
         );
       }
     } catch (error) {
-      console.warn('Face detection warmup failed:', error);
+      console.warn("Face detection warmup failed:", error);
     }
   }
 
