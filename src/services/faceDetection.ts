@@ -230,8 +230,12 @@ class MainBackend implements Backend {
     let active: ActiveDelegate = "CPU";
     if (pref === "auto") {
       try {
-        this.landmarker = await this.createLandmarker(FaceLandmarker, fileset, 'GPU');
-        active = 'GPU';
+        this.landmarker = await this.createLandmarker(
+          FaceLandmarker,
+          fileset,
+          "GPU",
+        );
+        active = "GPU";
       } catch (error) {
         console.warn('GPU delegate failed, falling back to CPU:', error);
       }
