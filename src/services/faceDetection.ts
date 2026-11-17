@@ -263,7 +263,7 @@ class MainBackend implements Backend {
 
   private ensureSampleCtx(): CanvasRenderingContext2D | null {
     if (!this.sampleCanvas) {
-      this.sampleCanvas = document.createElement('canvas');
+      this.sampleCanvas = document.createElement("canvas");
       this.sampleCanvas.width = 20;
       this.sampleCanvas.height = 20;
       this.sampleCtx = this.sampleCanvas.getContext('2d', { willReadFrequently: true });
