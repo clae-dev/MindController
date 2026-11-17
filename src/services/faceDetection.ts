@@ -278,7 +278,7 @@ class MainBackend implements Backend {
     const canvas = this.canvas;
     const ctx = this.canvasCtx;
     if (!video || !this.landmarker) {
-      throw new Error('Face detection not initialized');
+      throw new Error("Face detection not initialized");
     }
     if (!video.videoWidth || video.readyState < 2) return Promise.resolve(null);
     const sctx = this.ensureSampleCtx();
