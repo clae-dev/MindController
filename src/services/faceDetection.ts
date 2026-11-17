@@ -378,7 +378,8 @@ export class FaceDetectionService {
     canvas?: HTMLCanvasElement,
   ): Promise<void> {
     await this.loadModel();
-    if (!this.backend) throw new Error('Face detection backend not initialized');
+    if (!this.backend)
+      throw new Error("Face detection backend not initialized");
     // 프로파일에서 오버레이를 껐으면(TV 모드) 캔버스를 넘기지 않아 드로잉·전송 비용을 없앤다
     const overlay = perfProfile.drawOverlay ? (canvas ?? null) : null;
     await this.backend.bind(videoElement, overlay);
