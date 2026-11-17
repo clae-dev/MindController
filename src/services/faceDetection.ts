@@ -224,10 +224,11 @@ class MainBackend implements Backend {
   async load(pref: Delegate): Promise<ActiveDelegate> {
     // 메인 스레드 폴백 경로에서만 MediaPipe를 동적 로드한다 — 워커가 지원되는
     // 일반 브라우저에선 이 무거운 래퍼가 메인 번들에 포함되지 않는다.
-    const { FaceLandmarker, FilesetResolver } = await import('@mediapipe/tasks-vision');
-    const fileset = await FilesetResolver.forVisionTasks('/mediapipe/wasm');
-    let active: ActiveDelegate = 'CPU';
-    if (pref === 'auto') {
+    const { FaceLandmarker, FilesetResolver } =
+      await import("@mediapipe/tasks-vision");
+    const fileset = await FilesetResolver.forVisionTasks("/mediapipe/wasm");
+    let active: ActiveDelegate = "CPU";
+    if (pref === "auto") {
       try {
         this.landmarker = await this.createLandmarker(FaceLandmarker, fileset, 'GPU');
         active = 'GPU';
