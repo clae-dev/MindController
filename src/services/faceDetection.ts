@@ -257,7 +257,7 @@ class MainBackend implements Backend {
   ): Promise<void> {
     this.video = video;
     this.canvas = canvas;
-    this.canvasCtx = canvas ? canvas.getContext('2d') : null;
+    this.canvasCtx = canvas ? canvas.getContext("2d") : null;
     this.lastGaze = null;
   }
 
