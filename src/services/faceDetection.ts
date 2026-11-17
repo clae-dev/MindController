@@ -266,7 +266,9 @@ class MainBackend implements Backend {
       this.sampleCanvas = document.createElement("canvas");
       this.sampleCanvas.width = 20;
       this.sampleCanvas.height = 20;
-      this.sampleCtx = this.sampleCanvas.getContext('2d', { willReadFrequently: true });
+      this.sampleCtx = this.sampleCanvas.getContext("2d", {
+        willReadFrequently: true,
+      });
     }
     return this.sampleCtx;
   }
