@@ -75,7 +75,7 @@ async function createLandmarker(
 async function warmup(): Promise<void> {
   let bitmap: ImageBitmap;
   try {
-    const res = await fetch('/warmup-face.jpg');
+    const res = await fetch("/warmup-face.jpg");
     bitmap = await createImageBitmap(await res.blob());
   } catch (error) {
     // 워밍업 이미지 다운로드 실패는 관용 (모델 자체는 사용 가능) — 첫 감지가 느려질 뿐
