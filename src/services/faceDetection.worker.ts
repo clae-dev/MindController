@@ -31,10 +31,15 @@ export type WorkerIn =
 
 // 워커 → 메인
 export type WorkerOut =
-  | { type: 'loaded'; delegate: ActiveDelegate }
-  | { type: 'load-error'; message: string }
-  | { type: 'detect-result'; id: number; frame: FaceFrame | null; sample: Rgb | null }
-  | { type: 'detect-error'; id: number; message: string };
+  | { type: "loaded"; delegate: ActiveDelegate }
+  | { type: "load-error"; message: string }
+  | {
+      type: "detect-result";
+      id: number;
+      frame: FaceFrame | null;
+      sample: Rgb | null;
+    }
+  | { type: "detect-error"; id: number; message: string };
 
 const post = (msg: WorkerOut): void => (self as DedicatedWorkerGlobalScope).postMessage(msg);
 
