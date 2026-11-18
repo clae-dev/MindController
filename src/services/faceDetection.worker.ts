@@ -20,7 +20,7 @@ import {
   type Rgb,
 } from "./faceLandmarkerCore";
 
-export type ActiveDelegate = 'GPU' | 'CPU';
+export type ActiveDelegate = "GPU" | "CPU";
 
 // 메인 → 워커
 export type WorkerIn =
