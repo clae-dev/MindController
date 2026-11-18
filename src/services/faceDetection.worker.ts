@@ -96,9 +96,9 @@ async function warmup(): Promise<void> {
 
 // 요청된 위임으로 초기화하고 실제로 활성화된 위임을 반환한다
 async function load(pref: Delegate): Promise<ActiveDelegate> {
-  const fileset = await FilesetResolver.forVisionTasks('/mediapipe/wasm');
-  let active: ActiveDelegate = 'CPU';
-  if (pref === 'auto') {
+  const fileset = await FilesetResolver.forVisionTasks("/mediapipe/wasm");
+  let active: ActiveDelegate = "CPU";
+  if (pref === "auto") {
     try {
       landmarker = await createLandmarker(fileset, 'GPU');
       active = 'GPU';
