@@ -62,7 +62,7 @@ const nextTs = (): number => {
 
 async function createLandmarker(
   fileset: Awaited<ReturnType<typeof FilesetResolver.forVisionTasks>>,
-  delegate: ActiveDelegate
+  delegate: ActiveDelegate,
 ): Promise<FaceLandmarker> {
   return FaceLandmarker.createFromOptions(fileset, {
     baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate },
