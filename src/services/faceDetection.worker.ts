@@ -79,7 +79,7 @@ async function warmup(): Promise<void> {
     bitmap = await createImageBitmap(await res.blob());
   } catch (error) {
     // 워밍업 이미지 다운로드 실패는 관용 (모델 자체는 사용 가능) — 첫 감지가 느려질 뿐
-    console.warn('[worker] warmup image unavailable, skipping:', error);
+    console.warn("[worker] warmup image unavailable, skipping:", error);
     return;
   }
   // detectForVideo가 워커 컨텍스트에서 실제로 동작하는지 검증한다.
