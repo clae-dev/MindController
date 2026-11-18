@@ -87,7 +87,7 @@ async function warmup(): Promise<void> {
   try {
     const result = landmarker!.detectForVideo(bitmap, nextTs());
     if (!result.faceLandmarks || result.faceLandmarks.length === 0) {
-      console.warn('[worker] warmup image had no detectable face');
+      console.warn("[worker] warmup image had no detectable face");
     }
   } finally {
     bitmap.close();
