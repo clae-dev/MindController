@@ -24,10 +24,10 @@ export type ActiveDelegate = "GPU" | "CPU";
 
 // 메인 → 워커
 export type WorkerIn =
-  | { type: 'load'; delegate: Delegate }
-  | { type: 'bind'; canvas: OffscreenCanvas | null }
-  | { type: 'detect'; id: number; bitmap: ImageBitmap; w: number; h: number }
-  | { type: 'unbind' };
+  | { type: "load"; delegate: Delegate }
+  | { type: "bind"; canvas: OffscreenCanvas | null }
+  | { type: "detect"; id: number; bitmap: ImageBitmap; w: number; h: number }
+  | { type: "unbind" };
 
 // 워커 → 메인
 export type WorkerOut =
