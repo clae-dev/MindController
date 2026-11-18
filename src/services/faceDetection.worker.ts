@@ -100,8 +100,8 @@ async function load(pref: Delegate): Promise<ActiveDelegate> {
   let active: ActiveDelegate = "CPU";
   if (pref === "auto") {
     try {
-      landmarker = await createLandmarker(fileset, 'GPU');
-      active = 'GPU';
+      landmarker = await createLandmarker(fileset, "GPU");
+      active = "GPU";
     } catch (error) {
       console.warn('[worker] GPU delegate failed, falling back to CPU:', error);
     }
