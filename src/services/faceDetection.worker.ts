@@ -11,9 +11,14 @@
  * 이 파일은 utils/tvMode.ts를 import하면 안 된다 (document/localStorage 접근).
  */
 
-import { FaceLandmarker, FilesetResolver } from '@mediapipe/tasks-vision';
-import type { Delegate, FaceFrame } from '../types/index';
-import { buildFrame, OVERLAY_SCALE, type Point, type Rgb } from './faceLandmarkerCore';
+import { FaceLandmarker, FilesetResolver } from "@mediapipe/tasks-vision";
+import type { Delegate, FaceFrame } from "../types/index";
+import {
+  buildFrame,
+  OVERLAY_SCALE,
+  type Point,
+  type Rgb,
+} from "./faceLandmarkerCore";
 
 export type ActiveDelegate = 'GPU' | 'CPU';
 
