@@ -65,8 +65,8 @@ async function createLandmarker(
   delegate: ActiveDelegate,
 ): Promise<FaceLandmarker> {
   return FaceLandmarker.createFromOptions(fileset, {
-    baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate },
-    runningMode: 'VIDEO',
+    baseOptions: { modelAssetPath: "/models/face_landmarker.task", delegate },
+    runningMode: "VIDEO",
     numFaces: 1,
     outputFaceBlendshapes: true,
   });
