@@ -41,7 +41,8 @@ export type WorkerOut =
     }
   | { type: "detect-error"; id: number; message: string };
 
-const post = (msg: WorkerOut): void => (self as DedicatedWorkerGlobalScope).postMessage(msg);
+const post = (msg: WorkerOut): void =>
+  (self as DedicatedWorkerGlobalScope).postMessage(msg);
 
 let landmarker: FaceLandmarker | null = null;
 let bound = false;
