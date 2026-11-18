@@ -393,7 +393,7 @@ export class FaceDetectionService {
 
   // 얼굴이 감지되면 감정 + 긴장/웃음/시선 신호를 함께 반환 (긴장 감지용)
   async detectFaceFrame(): Promise<FaceFrame | null> {
-    if (!this.backend) throw new Error('Face detection not initialized');
+    if (!this.backend) throw new Error("Face detection not initialized");
     const t0 = performance.now();
     try {
       const frame = await this.backend.detect();
