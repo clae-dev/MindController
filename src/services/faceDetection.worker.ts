@@ -128,7 +128,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
       post({ type: "loaded", delegate });
     } catch (error) {
       post({
-        type: 'load-error',
+        type: "load-error",
         message: error instanceof Error ? error.message : String(error),
       });
     }
