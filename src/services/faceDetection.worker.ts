@@ -125,7 +125,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
   if (msg.type === "load") {
     try {
       const delegate = await load(msg.delegate);
-      post({ type: 'loaded', delegate });
+      post({ type: "loaded", delegate });
     } catch (error) {
       post({
         type: 'load-error',
