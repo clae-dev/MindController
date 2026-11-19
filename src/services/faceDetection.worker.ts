@@ -114,7 +114,7 @@ async function load(pref: Delegate): Promise<ActiveDelegate> {
 function ensureSampleCtx(): OffscreenCanvasRenderingContext2D | null {
   if (!sampleCanvas) {
     sampleCanvas = new OffscreenCanvas(20, 20);
-    sampleCtx = sampleCanvas.getContext('2d', { willReadFrequently: true });
+    sampleCtx = sampleCanvas.getContext("2d", { willReadFrequently: true });
   }
   return sampleCtx;
 }
