@@ -122,7 +122,7 @@ function ensureSampleCtx(): OffscreenCanvasRenderingContext2D | null {
 self.onmessage = async (e: MessageEvent<WorkerIn>) => {
   const msg = e.data;
 
-  if (msg.type === 'load') {
+  if (msg.type === "load") {
     try {
       const delegate = await load(msg.delegate);
       post({ type: 'loaded', delegate });
