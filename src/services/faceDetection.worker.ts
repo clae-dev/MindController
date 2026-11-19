@@ -103,7 +103,7 @@ async function load(pref: Delegate): Promise<ActiveDelegate> {
       landmarker = await createLandmarker(fileset, "GPU");
       active = "GPU";
     } catch (error) {
-      console.warn('[worker] GPU delegate failed, falling back to CPU:', error);
+      console.warn("[worker] GPU delegate failed, falling back to CPU:", error);
     }
   }
   if (!landmarker) landmarker = await createLandmarker(fileset, 'CPU');
