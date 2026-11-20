@@ -28,7 +28,9 @@ interface NormPt {
 // MediaPipe FaceLandmarker 결과의 우리가 쓰는 부분만 추린 최소 형태
 export interface LandmarkResult {
   faceLandmarks?: NormPt[][];
-  faceBlendshapes?: Array<{ categories: Array<{ categoryName: string; score: number }> }>;
+  faceBlendshapes?: Array<{
+    categories: Array<{ categoryName: string; score: number }>;
+  }>;
 }
 
 // 코끝 이동량(정규화)이 이 값을 넘으면 움직임이 커 rPPG 샘플을 건너뜀
