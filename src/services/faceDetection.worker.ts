@@ -135,7 +135,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
     return;
   }
 
-  if (msg.type === 'bind') {
+  if (msg.type === "bind") {
     overlay = msg.canvas;
     overlayCtx = overlay?.getContext('2d') ?? null;
     bound = true;
