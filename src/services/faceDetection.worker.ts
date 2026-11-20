@@ -188,7 +188,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
     } catch (error) {
       bitmap.close();
       post({
-        type: 'detect-error',
+        type: "detect-error",
         id,
         message: error instanceof Error ? error.message : String(error),
       });
