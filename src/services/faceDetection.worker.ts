@@ -155,7 +155,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
     const { id, bitmap, w, h } = msg;
     try {
       if (!landmarker || !bound) {
-        throw new Error('worker not initialized');
+        throw new Error("worker not initialized");
       }
       const sctx = ensureSampleCtx();
       if (!sctx) throw new Error('cannot get sample context');
