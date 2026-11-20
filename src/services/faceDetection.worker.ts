@@ -151,7 +151,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
     return;
   }
 
-  if (msg.type === 'detect') {
+  if (msg.type === "detect") {
     const { id, bitmap, w, h } = msg;
     try {
       if (!landmarker || !bound) {
