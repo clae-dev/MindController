@@ -143,7 +143,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
     return;
   }
 
-  if (msg.type === 'unbind') {
+  if (msg.type === "unbind") {
     overlay = null;
     overlayCtx = null;
     bound = false;
