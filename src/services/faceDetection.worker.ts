@@ -184,7 +184,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
       lastGaze = out.gaze;
       bitmap.close();
 
-      post({ type: 'detect-result', id, frame: out.frame, sample: out.sample });
+      post({ type: "detect-result", id, frame: out.frame, sample: out.sample });
     } catch (error) {
       bitmap.close();
       post({
