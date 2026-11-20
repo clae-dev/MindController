@@ -6,7 +6,7 @@
  * 2D 컨텍스트는 Canvas/OffscreenCanvas 양쪽 타입을 받는다.
  */
 
-import type { EmotionScores, FaceFrame } from '../types/index';
+import type { EmotionScores, FaceFrame } from "../types/index";
 
 export interface Point {
   x: number;
