@@ -158,7 +158,7 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
         throw new Error("worker not initialized");
       }
       const sctx = ensureSampleCtx();
-      if (!sctx) throw new Error('cannot get sample context');
+      if (!sctx) throw new Error("cannot get sample context");
 
       // 오버레이가 있을 때만: 크기 변경 시 버퍼 재할당 후 clear (절반 해상도, CSS로 확대)
       const ow = Math.round(w * OVERLAY_SCALE);
