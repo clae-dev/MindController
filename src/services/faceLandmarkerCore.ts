@@ -157,7 +157,8 @@ function blendshapeMap(
 }
 
 // 블렌드셰이프 조회 헬퍼 — 프레임마다 클로저를 새로 만들지 않도록 모듈 스코프에 둔다
-const shapeGet = (shape: Map<string, number>, name: string): number => shape.get(name) ?? 0;
+const shapeGet = (shape: Map<string, number>, name: string): number =>
+  shape.get(name) ?? 0;
 const shapePair = (shape: Map<string, number>, base: string): number =>
   (shapeGet(shape, `${base}Left`) + shapeGet(shape, `${base}Right`)) / 2;
 
