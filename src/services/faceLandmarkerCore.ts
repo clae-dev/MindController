@@ -148,7 +148,9 @@ export function drawLandmarks(
 // 프레임마다 새 Map을 만들지 않고 모듈 단일 인스턴스를 비우고 채운다.
 // (buildFrame은 스레드 내 동기 실행이며 반환 전에 이 Map을 모두 소비한다)
 const sharedShape = new Map<string, number>();
-function blendshapeMap(categories: Array<{ categoryName: string; score: number }>): Map<string, number> {
+function blendshapeMap(
+  categories: Array<{ categoryName: string; score: number }>,
+): Map<string, number> {
   sharedShape.clear();
   for (const c of categories) sharedShape.set(c.categoryName, c.score);
   return sharedShape;
