@@ -110,7 +110,12 @@ const CONNECTION_VERTICES: readonly number[] = [...new Set(CONNECTIONS.flat())];
 const MESH_COLOR = "#FFC72C";
 
 // 랜드마크 점·연결선 그리기 (정규화 좌표 → 픽셀 인라인 변환, 중간 배열 할당 없음)
-export function drawLandmarks(ctx: Ctx2D, landmarks: NormPt[], w: number, h: number): void {
+export function drawLandmarks(
+  ctx: Ctx2D,
+  landmarks: NormPt[],
+  w: number,
+  h: number,
+): void {
   // 점 — 한 패스로 모아 한 번에 fill (연결선에 쓰이는 정점만)
   ctx.fillStyle = MESH_COLOR;
   ctx.beginPath();
