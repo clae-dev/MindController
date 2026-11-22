@@ -256,7 +256,10 @@ function calculateEmotionFromLandmarks(landmarks: Point[]): EmotionScores {
   const eyeDistance = Math.abs(rightEye.y - leftEye.y);
 
   const happy = Math.min(100, mouthHeight > 15 ? mouthHeight * 3 : 0);
-  const surprised = Math.min(100, eyeDistance > 30 ? (eyeDistance - 20) * 2 : 0);
+  const surprised = Math.min(
+    100,
+    eyeDistance > 30 ? (eyeDistance - 20) * 2 : 0,
+  );
   const sad = Math.min(100, mouthHeight < 5 ? 50 : 0);
 
   const emotionScores: EmotionScores = {
