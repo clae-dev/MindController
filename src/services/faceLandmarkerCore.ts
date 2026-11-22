@@ -233,8 +233,23 @@ function calculateEmotionFromLandmarks(landmarks: Point[]): EmotionScores {
   const mouthTop = landmarks[13];
   const mouthBottom = landmarks[14];
 
-  if (!leftEye || !rightEye || !leftMouth || !rightMouth || !mouthTop || !mouthBottom) {
-    return { happy: 0, sad: 0, angry: 0, surprised: 0, neutral: 100, disgusted: 0, fearful: 0 };
+  if (
+    !leftEye ||
+    !rightEye ||
+    !leftMouth ||
+    !rightMouth ||
+    !mouthTop ||
+    !mouthBottom
+  ) {
+    return {
+      happy: 0,
+      sad: 0,
+      angry: 0,
+      surprised: 0,
+      neutral: 100,
+      disgusted: 0,
+      fearful: 0,
+    };
   }
 
   const mouthHeight = Math.abs(mouthBottom.y - mouthTop.y);
