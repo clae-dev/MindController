@@ -200,8 +200,12 @@ function calculateEmotionFromBlendshapes(
 
   const happy = clamp100((smile * 1.2 + cheekSquint * 0.4) * 100);
   const sad = clamp100((frown * 0.9 + browInnerUp * 0.5) * 100);
-  const angry = clamp100((browDown * 1.0 + eyeSquint * 0.4 + mouthPress * 0.5) * 100);
-  const surprised = clamp100((eyeWide * 0.7 + browOuterUp * 0.6 + jawOpen * 0.5) * 100);
+  const angry = clamp100(
+    (browDown * 1.0 + eyeSquint * 0.4 + mouthPress * 0.5) * 100,
+  );
+  const surprised = clamp100(
+    (eyeWide * 0.7 + browOuterUp * 0.6 + jawOpen * 0.5) * 100,
+  );
   const disgusted = clamp100((noseSneer * 1.2 + upperLipRaise * 0.6) * 100);
   const fearful = clamp100((eyeWide * 0.4 + browInnerUp * 0.4 + mouthStretch * 0.7) * 100);
 
