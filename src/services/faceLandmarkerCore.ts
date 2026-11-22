@@ -166,8 +166,8 @@ const clamp100 = (v: number): number => Math.min(100, Math.max(0, v));
 
 // 긴장 감지·웃음 판별에 쓰는 블렌드셰이프 부분집합 (0~1)
 function extractTensionSignals(
-  shape: Map<string, number>
-): Omit<FaceFrame, 'emotions' | 'gazeX' | 'gazeY' | 'headMotion'> {
+  shape: Map<string, number>,
+): Omit<FaceFrame, "emotions" | "gazeX" | "gazeY" | "headMotion"> {
   return {
     browDown: shapePair(shape, 'browDown'),
     mouthPress: shapePair(shape, 'mouthPress'),
