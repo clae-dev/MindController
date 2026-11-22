@@ -169,14 +169,14 @@ function extractTensionSignals(
   shape: Map<string, number>,
 ): Omit<FaceFrame, "emotions" | "gazeX" | "gazeY" | "headMotion"> {
   return {
-    browDown: shapePair(shape, 'browDown'),
-    mouthPress: shapePair(shape, 'mouthPress'),
-    noseSneer: shapePair(shape, 'noseSneer'),
-    eyeSquint: shapePair(shape, 'eyeSquint'),
-    mouthStretch: shapePair(shape, 'mouthStretch'),
-    smile: shapePair(shape, 'mouthSmile'),
-    cheekSquint: shapePair(shape, 'cheekSquint'),
-    blink: shapePair(shape, 'eyeBlink'),
+    browDown: shapePair(shape, "browDown"),
+    mouthPress: shapePair(shape, "mouthPress"),
+    noseSneer: shapePair(shape, "noseSneer"),
+    eyeSquint: shapePair(shape, "eyeSquint"),
+    mouthStretch: shapePair(shape, "mouthStretch"),
+    smile: shapePair(shape, "mouthSmile"),
+    cheekSquint: shapePair(shape, "cheekSquint"),
+    blink: shapePair(shape, "eyeBlink"),
   };
 }
 
