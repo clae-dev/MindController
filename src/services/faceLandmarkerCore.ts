@@ -181,20 +181,22 @@ function extractTensionSignals(
 }
 
 // ARKit 스타일 블렌드셰이프(0~1) 조합으로 7종 감정 점수(0~100) 산출
-function calculateEmotionFromBlendshapes(shape: Map<string, number>): EmotionScores {
-  const smile = shapePair(shape, 'mouthSmile');
-  const cheekSquint = shapePair(shape, 'cheekSquint');
-  const frown = shapePair(shape, 'mouthFrown');
-  const browInnerUp = shapeGet(shape, 'browInnerUp');
-  const browDown = shapePair(shape, 'browDown');
-  const eyeSquint = shapePair(shape, 'eyeSquint');
-  const mouthPress = shapePair(shape, 'mouthPress');
-  const eyeWide = shapePair(shape, 'eyeWide');
-  const browOuterUp = shapePair(shape, 'browOuterUp');
-  const jawOpen = shapeGet(shape, 'jawOpen');
-  const noseSneer = shapePair(shape, 'noseSneer');
-  const upperLipRaise = shapePair(shape, 'mouthUpperUp');
-  const mouthStretch = shapePair(shape, 'mouthStretch');
+function calculateEmotionFromBlendshapes(
+  shape: Map<string, number>,
+): EmotionScores {
+  const smile = shapePair(shape, "mouthSmile");
+  const cheekSquint = shapePair(shape, "cheekSquint");
+  const frown = shapePair(shape, "mouthFrown");
+  const browInnerUp = shapeGet(shape, "browInnerUp");
+  const browDown = shapePair(shape, "browDown");
+  const eyeSquint = shapePair(shape, "eyeSquint");
+  const mouthPress = shapePair(shape, "mouthPress");
+  const eyeWide = shapePair(shape, "eyeWide");
+  const browOuterUp = shapePair(shape, "browOuterUp");
+  const jawOpen = shapeGet(shape, "jawOpen");
+  const noseSneer = shapePair(shape, "noseSneer");
+  const upperLipRaise = shapePair(shape, "mouthUpperUp");
+  const mouthStretch = shapePair(shape, "mouthStretch");
 
   const happy = clamp100((smile * 1.2 + cheekSquint * 0.4) * 100);
   const sad = clamp100((frown * 0.9 + browInnerUp * 0.5) * 100);
