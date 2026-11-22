@@ -286,7 +286,7 @@ function sampleBox(
   w: number,
   h: number,
   vw: number,
-  vh: number
+  vh: number,
 ): Rgb | null {
   const pw = w * vw;
   const ph = h * vh;
