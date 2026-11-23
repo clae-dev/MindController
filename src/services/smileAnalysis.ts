@@ -43,7 +43,7 @@ export function computeSmileAuthenticity(
 ): SmileResult {
   const faint: SmileResult = {
     authenticity: 0,
-    verdict: 'faint',
+    verdict: "faint",
     smile: 0,
     cheekSquint: 0,
     eyeEngage: 0,
