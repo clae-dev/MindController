@@ -320,7 +320,7 @@ function sampleForehead(
   source: CanvasImageSource,
   normalized: NormPt[],
   vw: number,
-  vh: number
+  vh: number,
 ): Rgb | null {
   if (!vw || !vh) return null;
 
