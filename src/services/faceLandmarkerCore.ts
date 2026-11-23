@@ -380,7 +380,8 @@ export interface BuildFrameResult {
 // FaceLandmarker 결과 1개 → FaceFrame + 심박 샘플 + 갱신된 gaze.
 // 드로잉/샘플링은 주입된 컨텍스트에서 수행되므로 메인/워커 양쪽에서 동작한다.
 export function buildFrame(deps: BuildFrameDeps): BuildFrameResult {
-  const { result, drawCtx, drawW, drawH, sampleCtx, source, w, h, lastGaze } = deps;
+  const { result, drawCtx, drawW, drawH, sampleCtx, source, w, h, lastGaze } =
+    deps;
   const normalized = result.faceLandmarks?.[0];
   if (!normalized || normalized.length === 0) {
     return { frame: null, sample: null, gaze: lastGaze };
