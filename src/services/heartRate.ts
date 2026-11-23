@@ -58,7 +58,7 @@ class HeartRateService {
 
     // 3) Hann 윈도우
     const windowed = detrended.map(
-      (v, i) => v * (0.5 - 0.5 * Math.cos((2 * Math.PI * i) / (n - 1)))
+      (v, i) => v * (0.5 - 0.5 * Math.cos((2 * Math.PI * i) / (n - 1))),
     );
 
     // 4) 관심 대역에서 직접 DFT 파워 스펙트럼
