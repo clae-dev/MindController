@@ -1,4 +1,4 @@
-import type { EmotionScores } from '../types/index';
+import type { EmotionScores } from "../types/index";
 
 /**
  * 분포 기반 자동 보정 — 측정이 쌓일수록 판정이 정확해진다.
