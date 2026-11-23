@@ -399,7 +399,10 @@ export function buildFrame(deps: BuildFrameDeps): BuildFrameResult {
   const gaze = { x: gazeX, y: gazeY };
 
   // rPPG: 움직임이 작을 때만 피부 ROI 수집 (품질 게이팅)
-  const sample = headMotion < MOTION_GATE ? sampleForehead(sampleCtx, source, normalized, w, h) : null;
+  const sample =
+    headMotion < MOTION_GATE
+      ? sampleForehead(sampleCtx, source, normalized, w, h)
+      : null;
 
   // 블렌드셰이프 기반 계산 — 랜드마크 거리 추정보다 훨씬 정확
   const blendshapes = result.faceBlendshapes?.[0]?.categories;
