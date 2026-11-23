@@ -337,8 +337,10 @@ function sampleForehead(
   ];
   const leftCheek = normalized[50];
   const rightCheek = normalized[280];
-  if (leftCheek) rois.push({ cx: leftCheek.x, cy: leftCheek.y, w: fh * 0.9, h: fh * 0.9 });
-  if (rightCheek) rois.push({ cx: rightCheek.x, cy: rightCheek.y, w: fh * 0.9, h: fh * 0.9 });
+  if (leftCheek)
+    rois.push({ cx: leftCheek.x, cy: leftCheek.y, w: fh * 0.9, h: fh * 0.9 });
+  if (rightCheek)
+    rois.push({ cx: rightCheek.x, cy: rightCheek.y, w: fh * 0.9, h: fh * 0.9 });
 
   let r = 0;
   let g = 0;
