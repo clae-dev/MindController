@@ -77,7 +77,8 @@ export function computeSmileAuthenticity(
       ? clamp01(Math.max(0, eyeRaw - baseEye) / SCALE_DELTA)
       : clamp01(eyeRaw / SCALE);
   const authenticity = Math.round(score * 100);
-  const verdict: SmileResult['verdict'] = authenticity >= GENUINE_T ? 'genuine' : 'forced';
+  const verdict: SmileResult["verdict"] =
+    authenticity >= GENUINE_T ? "genuine" : "forced";
 
   return { authenticity, verdict, smile, cheekSquint: cheek, eyeEngage: eyeRaw, baseEye, lowConfidence };
 }
