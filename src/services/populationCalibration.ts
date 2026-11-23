@@ -60,7 +60,11 @@ class PopulationCalibrationService {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as CalibrationStats;
-        if (typeof parsed.count === 'number' && parsed.stress && parsed.emotions) {
+        if (
+          typeof parsed.count === "number" &&
+          parsed.stress &&
+          parsed.emotions
+        ) {
           return parsed;
         }
       }
