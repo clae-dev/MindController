@@ -80,5 +80,13 @@ export function computeSmileAuthenticity(
   const verdict: SmileResult["verdict"] =
     authenticity >= GENUINE_T ? "genuine" : "forced";
 
-  return { authenticity, verdict, smile, cheekSquint: cheek, eyeEngage: eyeRaw, baseEye, lowConfidence };
+  return {
+    authenticity,
+    verdict,
+    smile,
+    cheekSquint: cheek,
+    eyeEngage: eyeRaw,
+    baseEye,
+    lowConfidence,
+  };
 }
