@@ -5,8 +5,13 @@
  * 주의: 거짓말을 판별하는 것이 아니라 각성/긴장 수준을 추정하는 엔터테인먼트용 도구다.
  */
 
-import type { FaceFrame, TensionBreakdown, TensionSummary, QuestionResult } from '../types/index';
-import { heartRateService } from './heartRate';
+import type {
+  FaceFrame,
+  TensionBreakdown,
+  TensionSummary,
+  QuestionResult,
+} from "../types/index";
+import { heartRateService } from "./heartRate";
 
 // 성분별 가중치 (합 1.0)
 const WEIGHTS: TensionBreakdown = {
