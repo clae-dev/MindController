@@ -37,7 +37,10 @@ export function meanEyeEngage(frames: FaceFrame[]): number {
   return mean(src.map(eyeEngageOf));
 }
 
-export function computeSmileAuthenticity(frames: FaceFrame[], baseEye = 0): SmileResult {
+export function computeSmileAuthenticity(
+  frames: FaceFrame[],
+  baseEye = 0,
+): SmileResult {
   const faint: SmileResult = {
     authenticity: 0,
     verdict: 'faint',
