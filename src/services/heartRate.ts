@@ -34,7 +34,8 @@ class HeartRateService {
     const cutoff = t - MAX_SAMPLE_AGE_MS;
     if (this.samples[0].t < cutoff) {
       let drop = 0;
-      while (drop < this.samples.length && this.samples[drop].t < cutoff) drop++;
+      while (drop < this.samples.length && this.samples[drop].t < cutoff)
+        drop++;
       this.samples.splice(0, drop);
     }
   }
