@@ -8,7 +8,7 @@
  * 가능하면 무표정 baseline 대비 "증가량"으로 판정한다.
  */
 
-import type { FaceFrame, SmileResult } from '../types/index';
+import type { FaceFrame, SmileResult } from "../types/index";
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 const mean = (arr: number[]) => (arr.length ? arr.reduce((a, v) => a + v, 0) / arr.length : 0);
