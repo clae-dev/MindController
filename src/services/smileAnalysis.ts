@@ -26,7 +26,8 @@ const GENUINE_T = 55; // 이 점수 이상이면 진짜 웃음
 const MOTION_GATE = 0.02; // 흔들린(블러) 프레임 제외 기준 (faceDetection과 동일)
 
 // 한 프레임의 눈가 근육 동반 정도 (0~1)
-const eyeEngageOf = (f: FaceFrame) => clamp01(W_CHEEK * f.cheekSquint + W_EYE * f.eyeSquint);
+const eyeEngageOf = (f: FaceFrame) =>
+  clamp01(W_CHEEK * f.cheekSquint + W_EYE * f.eyeSquint);
 
 // baseline(무표정) 프레임에서 평균 눈가 engagement — 모션 게이팅 후 계산
 export function meanEyeEngage(frames: FaceFrame[]): number {
