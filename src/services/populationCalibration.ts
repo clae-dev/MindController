@@ -19,7 +19,7 @@ interface CalibrationStats {
   emotions: Record<keyof EmotionScores, RunningStat>;
 }
 
-const STORAGE_KEY = 'mc-population-stats-v1';
+const STORAGE_KEY = "mc-population-stats-v1";
 const MIN_SAMPLES = 15; // 이보다 표본이 적으면 보정하지 않음
 const MIN_STD = 5; // 분산이 너무 작을 때의 과보정 방지
 
