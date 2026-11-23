@@ -446,6 +446,8 @@ export function buildFrame(deps: BuildFrameDeps): BuildFrameResult {
 // 7종 감정 중 최고 점수 감정명 (순수 함수 — 메인 스레드에서 사용)
 export function getPrimaryEmotion(scores: EmotionScores): string {
   const entries = Object.entries(scores);
-  const [emotion] = entries.reduce((max, current) => (current[1] > max[1] ? current : max));
+  const [emotion] = entries.reduce((max, current) =>
+    current[1] > max[1] ? current : max,
+  );
   return emotion;
 }
