@@ -87,7 +87,8 @@ class PopulationCalibrationService {
     this.stats.count += 1;
     updateStat(this.stats.stress, this.stats.count, rawStressIndex);
     (Object.keys(this.stats.emotions) as Array<keyof EmotionScores>).forEach(
-      (key) => updateStat(this.stats.emotions[key], this.stats.count, scores[key])
+      (key) =>
+        updateStat(this.stats.emotions[key], this.stats.count, scores[key]),
     );
     this.save();
   }
