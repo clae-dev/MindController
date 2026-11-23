@@ -393,7 +393,9 @@ export function buildFrame(deps: BuildFrameDeps): BuildFrameResult {
   const nose = normalized[1] ?? normalized[4] ?? { x: 0.5, y: 0.5 };
   const gazeX = nose.x;
   const gazeY = nose.y;
-  const headMotion = lastGaze ? Math.hypot(gazeX - lastGaze.x, gazeY - lastGaze.y) : 0;
+  const headMotion = lastGaze
+    ? Math.hypot(gazeX - lastGaze.x, gazeY - lastGaze.y)
+    : 0;
   const gaze = { x: gazeX, y: gazeY };
 
   // rPPG: 움직임이 작을 때만 피부 ROI 수집 (품질 게이팅)
