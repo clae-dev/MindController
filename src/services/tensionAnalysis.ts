@@ -226,7 +226,7 @@ class TensionAnalysisService {
   // 라이브 프레임 1개 처리 → 현재 긴장 지수 + 성분 기여도 + 신뢰도 반환
   pushFrame(
     frame: FaceFrame,
-    t: number
+    t: number,
   ): { tension: number; breakdown: TensionBreakdown; confidence: number } {
     const base = this.baseline ?? {
       facial: 0,
