@@ -109,7 +109,11 @@ function blinkRateOf(records: FrameRecord[]): number {
   if (records.length < 2) return 0;
   let edges = 0;
   for (let i = 1; i < records.length; i++) {
-    if (records[i].blink >= BLINK_THRESHOLD && records[i - 1].blink < BLINK_THRESHOLD) edges += 1;
+    if (
+      records[i].blink >= BLINK_THRESHOLD &&
+      records[i - 1].blink < BLINK_THRESHOLD
+    )
+      edges += 1;
   }
   const durSec = (records[records.length - 1].t - records[0].t) / 1000;
   return durSec > 0 ? edges / durSec : 0;
