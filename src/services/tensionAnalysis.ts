@@ -281,7 +281,10 @@ class TensionAnalysisService {
     const tensionRaw = clamp01(raw) * 100;
 
     // 지수이동평균으로 표시 안정화
-    this.ema = this.sessionCount === 0 ? tensionRaw : this.ema + EMA_ALPHA * (tensionRaw - this.ema);
+    this.ema =
+      this.sessionCount === 0
+        ? tensionRaw
+        : this.ema + EMA_ALPHA * (tensionRaw - this.ema);
     const tension = Math.round(this.ema);
 
     // 신뢰도: 최근 윈도의 저품질(움직임 큰) 프레임 비율
