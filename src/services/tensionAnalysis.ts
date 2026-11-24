@@ -338,9 +338,9 @@ class TensionAnalysisService {
 
     // 성분별 누적 기여 합 → 최대 기여 신호
     const totals = this.breakdownTotals;
-    const topSignal = (Object.keys(totals) as Array<keyof TensionBreakdown>).reduce((a, b) =>
-      totals[b] > totals[a] ? b : a
-    );
+    const topSignal = (
+      Object.keys(totals) as Array<keyof TensionBreakdown>
+    ).reduce((a, b) => (totals[b] > totals[a] ? b : a));
 
     const band: TensionSummary['band'] = peak < 33 ? 'calm' : peak < 66 ? 'mild' : 'tense';
     const durationSec =
