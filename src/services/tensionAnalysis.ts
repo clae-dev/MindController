@@ -342,7 +342,8 @@ class TensionAnalysisService {
       Object.keys(totals) as Array<keyof TensionBreakdown>
     ).reduce((a, b) => (totals[b] > totals[a] ? b : a));
 
-    const band: TensionSummary['band'] = peak < 33 ? 'calm' : peak < 66 ? 'mild' : 'tense';
+    const band: TensionSummary["band"] =
+      peak < 33 ? "calm" : peak < 66 ? "mild" : "tense";
     const durationSec =
       this.startT !== null && this.lastT !== null ? Math.round((this.lastT - this.startT) / 1000) : 0;
 
