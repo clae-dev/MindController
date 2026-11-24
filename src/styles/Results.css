@@ -273,7 +273,7 @@
 
 /* 채워진 게이지 위로 빛이 천천히 반복해 흐름 */
 .gauge-fill::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
