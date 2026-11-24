@@ -261,7 +261,9 @@ class TensionAnalysisService {
     // baseline 대비 정규화된 편차 (양의 변화만 긴장으로 간주, 깜빡임은 절대 변화)
     const n: TensionBreakdown = {
       facial: clamp01(Math.max(0, facialNow - base.facial) / SCALES.facial),
-      instability: clamp01(Math.max(0, instabilityNow - base.instability) / SCALES.instability),
+      instability: clamp01(
+        Math.max(0, instabilityNow - base.instability) / SCALES.instability,
+      ),
       blink: clamp01(Math.abs(blinkRateNow - base.blinkRate) / SCALES.blink),
       gaze: clamp01(Math.max(0, gazeVarNow - base.gazeVar) / SCALES.gaze),
       heart:
