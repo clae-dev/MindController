@@ -409,7 +409,7 @@
 
 .quote-card figcaption::before,
 .quote-card figcaption::after {
-  content: '';
+  content: "";
   width: 26px;
   height: 1px;
   background: var(--line);
