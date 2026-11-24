@@ -162,7 +162,12 @@ class TensionAnalysisService {
   private lastT: number | null = null;
   private cachedBpm: number | null = null;
   private lastBpmCalcT = 0;
-  private segment: { label: string; peak: number; sum: number; count: number } | null = null;
+  private segment: {
+    label: string;
+    peak: number;
+    sum: number;
+    count: number;
+  } | null = null;
 
   reset(): void {
     this.baselineRecords = [];
