@@ -351,7 +351,7 @@
 
 /* 라벨을 구슬에 붙인 테이프 */
 .quote-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 50%;
