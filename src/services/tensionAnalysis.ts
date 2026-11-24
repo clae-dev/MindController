@@ -354,7 +354,9 @@ class TensionAnalysisService {
       average,
       band,
       topSignal,
-      confidence: clamp01(this.confidenceCount ? this.confidenceSum / this.confidenceCount : 0),
+      confidence: clamp01(
+        this.confidenceCount ? this.confidenceSum / this.confidenceCount : 0,
+      ),
       durationSec,
     };
   }
