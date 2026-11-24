@@ -345,7 +345,9 @@ class TensionAnalysisService {
     const band: TensionSummary["band"] =
       peak < 33 ? "calm" : peak < 66 ? "mild" : "tense";
     const durationSec =
-      this.startT !== null && this.lastT !== null ? Math.round((this.lastT - this.startT) / 1000) : 0;
+      this.startT !== null && this.lastT !== null
+        ? Math.round((this.lastT - this.startT) / 1000)
+        : 0;
 
     return {
       peak,
