@@ -177,7 +177,13 @@ class TensionAnalysisService {
     this.sessionPeak = 0;
     this.sessionSum = 0;
     this.sessionCount = 0;
-    this.breakdownTotals = { facial: 0, instability: 0, blink: 0, gaze: 0, heart: 0 };
+    this.breakdownTotals = {
+      facial: 0,
+      instability: 0,
+      blink: 0,
+      gaze: 0,
+      heart: 0,
+    };
     this.confidenceSum = 0;
     this.confidenceCount = 0;
     this.startT = null;
