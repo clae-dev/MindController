@@ -64,7 +64,7 @@ function facialTension(f: FaceFrame): number {
       f.mouthPress * 0.8 +
       f.noseSneer * 0.6 +
       f.eyeSquint * 0.4 +
-      f.mouthStretch * 0.5
+      f.mouthStretch * 0.5,
   );
 }
 
