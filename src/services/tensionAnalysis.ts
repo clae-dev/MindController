@@ -321,7 +321,7 @@ class TensionAnalysisService {
   }
 
   endSegment(): QuestionResult {
-    const seg = this.segment ?? { label: '', peak: 0, sum: 0, count: 0 };
+    const seg = this.segment ?? { label: "", peak: 0, sum: 0, count: 0 };
     this.segment = null;
     return {
       question: seg.label,
