@@ -332,7 +332,9 @@ class TensionAnalysisService {
 
   getSummary(): TensionSummary {
     const peak = this.sessionPeak;
-    const average = this.sessionCount ? Math.round(this.sessionSum / this.sessionCount) : 0;
+    const average = this.sessionCount
+      ? Math.round(this.sessionSum / this.sessionCount)
+      : 0;
 
     // 성분별 누적 기여 합 → 최대 기여 신호
     const totals = this.breakdownTotals;
