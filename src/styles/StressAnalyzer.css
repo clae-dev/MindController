@@ -153,7 +153,7 @@
 
 /* 호버 시 빛이 한 번 스윽 지나가는 시머 */
 .start-button::after {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
