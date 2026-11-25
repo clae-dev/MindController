@@ -18,7 +18,10 @@
   border-radius: 14px;
   padding: 18px 20px;
   cursor: pointer;
-  transition: transform 0.18s var(--ease-spring), border-color 0.2s ease, box-shadow 0.25s ease;
+  transition:
+    transform 0.18s var(--ease-spring),
+    border-color 0.2s ease,
+    box-shadow 0.25s ease;
 }
 
 /* 우측 화살표 어포던스 — 호버 시 살짝 밀림 */
