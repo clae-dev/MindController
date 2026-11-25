@@ -578,7 +578,9 @@
 /* 우세하지 않은 감정은 흑백으로 물러난다 */
 .lever-face {
   filter: grayscale(0.9) brightness(0.72);
-  transition: filter 0.35s ease, transform 0.35s var(--ease-spring);
+  transition:
+    filter 0.35s ease,
+    transform 0.35s var(--ease-spring);
 }
 
 .lever.is-on .lever-face {
