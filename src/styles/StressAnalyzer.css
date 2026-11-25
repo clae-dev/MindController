@@ -503,7 +503,11 @@
   right: 0;
   bottom: 0;
   height: var(--fill, 0%);
-  background: linear-gradient(180deg, rgba(255, 222, 122, 0.95), rgba(240, 174, 0, 0.92));
+  background: linear-gradient(
+    180deg,
+    rgba(255, 222, 122, 0.95),
+    rgba(240, 174, 0, 0.92)
+  );
   box-shadow: 0 0 24px rgba(255, 199, 44, 0.9);
   transition: height 0.3s var(--ease-soft);
 }
