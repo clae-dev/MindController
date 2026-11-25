@@ -586,7 +586,9 @@
 .lever.is-on .lever-face {
   filter: none;
   transform: scale(1.24);
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1), 0 0 20px -3px var(--glow);
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.1),
+    0 0 20px -3px var(--glow);
   border-radius: 50%;
 }
 
