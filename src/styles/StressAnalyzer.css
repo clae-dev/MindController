@@ -392,7 +392,7 @@
 /* 글로우는 정적 box-shadow를 가진 의사요소의 opacity만 펄스 →
    매 프레임 box-shadow를 다시 그리지 않고 컴포지터에서 합성(repaint 회피) */
 .analyzing-state .video-frame::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   border-radius: 14px;
