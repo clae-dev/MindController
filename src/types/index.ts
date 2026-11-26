@@ -80,7 +80,7 @@ export interface TensionBreakdown {
 export interface TensionSummary {
   peak: number; // 최고 긴장 지수 (0~100)
   average: number; // 평균 긴장 지수 (0~100)
-  band: 'calm' | 'mild' | 'tense'; // 판정 밴드
+  band: "calm" | "mild" | "tense"; // 판정 밴드
   topSignal: keyof TensionBreakdown; // 가장 크게 기여한 신호
   confidence: number; // 측정 신뢰도 (0~1)
   durationSec: number; // 측정 시간
