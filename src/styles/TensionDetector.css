@@ -184,7 +184,7 @@
 
 /* 게이지 위로 빛이 계속 흐르며 살아있는 느낌 */
 .tension-fill::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.5), transparent);
