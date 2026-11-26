@@ -14,7 +14,7 @@
  *   debug=1      성능 HUD 표시
  */
 
-import type { Delegate } from '../types/index';
+import type { Delegate } from "../types/index";
 
 export type TvSource = 'url' | 'stored' | 'ua' | 'none';
 
