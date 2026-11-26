@@ -17,8 +17,8 @@ export interface PerfStats {
 }
 
 export const perfStats: PerfStats = {
-  backend: '-',
-  delegate: '-',
+  backend: "-",
+  delegate: "-",
   detectMs: 0,
   loopFps: 0,
   captureW: 0,
