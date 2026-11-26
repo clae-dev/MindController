@@ -54,7 +54,8 @@ export function recordDetect(
 
 export function recordError(err: unknown): void {
   perfStats.errors += 1;
-  perfStats.lastError = err instanceof Error ? `${err.name}: ${err.message}` : String(err);
+  perfStats.lastError =
+    err instanceof Error ? `${err.name}: ${err.message}` : String(err);
 }
 
 // 개발자도구가 없는 기기(TV)에서 예외를 HUD로 보기 위한 전역 훅 — debug 모드에서만 설치
