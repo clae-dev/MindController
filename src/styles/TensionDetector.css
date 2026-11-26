@@ -87,7 +87,9 @@
   padding: 12px;
   cursor: pointer;
   border-radius: 999px;
-  transition: color 0.2s, background 0.2s;
+  transition:
+    color 0.2s,
+    background 0.2s;
 }
 
 .ghost-button:hover {
