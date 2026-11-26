@@ -30,7 +30,7 @@ export interface PerfProfile {
   debug: boolean; // PerfHud 표시
 }
 
-type Preset = Omit<PerfProfile, 'tv' | 'tvSource' | 'debug'>;
+type Preset = Omit<PerfProfile, "tv" | "tvSource" | "debug">;
 
 const STORAGE_KEY = 'mc-tv-mode'; // '1' | '0'
 const TV_UA = /Web0S|webOS|SmartTV|WebAppManager/i;
