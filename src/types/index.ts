@@ -105,4 +105,4 @@ export interface SmileResult {
 }
 
 // MediaPipe 추론 위임: auto = GPU 시도 후 실패 시 CPU 폴백, CPU = 처음부터 CPU만
-export type Delegate = 'auto' | 'CPU';
+export type Delegate = "auto" | "CPU";
