@@ -60,6 +60,6 @@ export function recordError(err: unknown): void {
 
 // 개발자도구가 없는 기기(TV)에서 예외를 HUD로 보기 위한 전역 훅 — debug 모드에서만 설치
 export function installErrorHooks(): void {
-  window.addEventListener('error', (e) => recordError(e.error ?? e.message));
-  window.addEventListener('unhandledrejection', (e) => recordError(e.reason));
+  window.addEventListener("error", (e) => recordError(e.error ?? e.message));
+  window.addEventListener("unhandledrejection", (e) => recordError(e.reason));
 }
