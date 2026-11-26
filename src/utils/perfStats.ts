@@ -35,7 +35,11 @@ let lastCalledAt = 0;
 const ema = (prev: number, next: number): number =>
   prev === 0 ? next : prev + EMA_ALPHA * (next - prev);
 
-export function recordDetect(durationMs: number, calledAt: number, faceFound: boolean): void {
+export function recordDetect(
+  durationMs: number,
+  calledAt: number,
+  faceFound: boolean,
+): void {
   perfStats.frames += 1;
   if (faceFound) perfStats.faces += 1;
   perfStats.detectMs = ema(perfStats.detectMs, durationMs);
