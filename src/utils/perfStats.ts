@@ -46,7 +46,8 @@ export function recordDetect(
   if (lastCalledAt > 0) {
     const gap = calledAt - lastCalledAt;
     // 세션 간 긴 공백(측정 중단 후 재시작)은 fps 통계에서 제외
-    if (gap > 0 && gap < 2000) perfStats.loopFps = ema(perfStats.loopFps, 1000 / gap);
+    if (gap > 0 && gap < 2000)
+      perfStats.loopFps = ema(perfStats.loopFps, 1000 / gap);
   }
   lastCalledAt = calledAt;
 }
