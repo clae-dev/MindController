@@ -136,7 +136,9 @@
   border-radius: 999px;
   box-shadow: 0 0 14px -2px rgba(255, 199, 44, 0.65);
   transform: translateX(-100%);
-  transition: transform 0.18s linear, box-shadow 0.3s ease;
+  transition:
+    transform 0.18s linear,
+    box-shadow 0.3s ease;
 }
 
 .tension-fill-color {
