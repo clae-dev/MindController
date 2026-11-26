@@ -26,7 +26,7 @@ export const perfStats: PerfStats = {
   frames: 0,
   faces: 0,
   errors: 0,
-  lastError: '',
+  lastError: "",
 };
 
 const EMA_ALPHA = 0.1;
