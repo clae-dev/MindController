@@ -25,7 +25,7 @@ export interface PerfProfile {
   captureWidth: number; // getUserMedia ideal 너비
   captureHeight: number; // getUserMedia ideal 높이
   drawOverlay: boolean; // 랜드마크 메쉬 오버레이 그리기 여부
-  lottie: 'play' | 'still'; // 이모지 Lottie 재생 / 첫 프레임 정지
+  lottie: "play" | "still"; // 이모지 Lottie 재생 / 첫 프레임 정지
   delegate: Delegate; // MediaPipe 추론 위임
   debug: boolean; // PerfHud 표시
 }
