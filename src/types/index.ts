@@ -25,7 +25,7 @@ export interface Quote {
 
 export interface AnalysisSummary {
   primaryEmotion: string;
-  stressLevel: 'low' | 'medium' | 'high';
+  stressLevel: "low" | "medium" | "high";
   stressIndex: number;
   keyword: string; // 강도까지 반영한 표정 묘사 (예: '잔잔한 미소가 머무는 얼굴')
   emotionDetail: string; // 보조 감정 설명 (예: '놀람의 기색도 살짝 함께 보였어요')
