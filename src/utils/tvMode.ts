@@ -16,7 +16,7 @@
 
 import type { Delegate } from "../types/index";
 
-export type TvSource = 'url' | 'stored' | 'ua' | 'none';
+export type TvSource = "url" | "stored" | "ua" | "none";
 
 export interface PerfProfile {
   tv: boolean;
