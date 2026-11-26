@@ -26,7 +26,7 @@
 
 /* 우측 화살표 어포던스 — 호버 시 살짝 밀림 */
 .mode-card::after {
-  content: '→';
+  content: "→";
   margin-left: auto;
   color: var(--ink-faint);
   font-size: 1.25em;
