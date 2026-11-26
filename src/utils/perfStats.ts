@@ -4,8 +4,8 @@
  */
 
 export interface PerfStats {
-  backend: 'worker' | 'main' | '-';
-  delegate: 'GPU' | 'CPU' | '-';
+  backend: "worker" | "main" | "-";
+  delegate: "GPU" | "CPU" | "-";
   detectMs: number; // detect() 왕복 시간 EMA
   loopFps: number; // 연속 detect 호출 간격 기반 EMA
   captureW: number; // 실제 videoWidth
