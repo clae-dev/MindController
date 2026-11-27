@@ -50,8 +50,8 @@ const PRESETS: Record<"default" | "tv", Preset> = {
     captureWidth: 480,
     captureHeight: 360,
     drawOverlay: false,
-    lottie: 'still',
-    delegate: 'auto',
+    lottie: "still",
+    delegate: "auto",
   },
 };
 
