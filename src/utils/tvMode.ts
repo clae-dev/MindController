@@ -106,7 +106,7 @@ const clamp = (v: number, lo: number, hi: number): number =>
 function applyOverrides(base: Preset, params: URLSearchParams): Preset {
   const out: Preset = { ...base };
 
-  const fps = Number(params.get('fps'));
+  const fps = Number(params.get("fps"));
   if (Number.isFinite(fps) && fps > 0) {
     out.detectionIntervalMs = Math.round(1000 / clamp(fps, 2, 30));
   }
