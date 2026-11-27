@@ -111,7 +111,7 @@ function applyOverrides(base: Preset, params: URLSearchParams): Preset {
     out.detectionIntervalMs = Math.round(1000 / clamp(fps, 2, 30));
   }
 
-  const cap = /^(\d{2,4})x(\d{2,4})$/i.exec(params.get('cap') ?? '');
+  const cap = /^(\d{2,4})x(\d{2,4})$/i.exec(params.get("cap") ?? "");
   if (cap) {
     out.captureWidth = Number(cap[1]);
     out.captureHeight = Number(cap[2]);
