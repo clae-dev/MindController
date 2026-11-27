@@ -35,7 +35,7 @@ type Preset = Omit<PerfProfile, "tv" | "tvSource" | "debug">;
 const STORAGE_KEY = "mc-tv-mode"; // '1' | '0'
 const TV_UA = /Web0S|webOS|SmartTV|WebAppManager/i;
 
-const PRESETS: Record<'default' | 'tv', Preset> = {
+const PRESETS: Record<"default" | "tv", Preset> = {
   default: {
     detectionIntervalMs: 100,
     captureWidth: 640,
