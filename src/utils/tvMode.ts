@@ -93,7 +93,7 @@ function resolveTvMode(params: URLSearchParams): {
   if (q === "auto") writeStored(null);
 
   const stored = readStored();
-  if (stored !== null) return { tv: stored === '1', source: 'stored' };
+  if (stored !== null) return { tv: stored === "1", source: "stored" };
 
   const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
   if (TV_UA.test(ua)) return { tv: true, source: 'ua' };
