@@ -72,7 +72,7 @@ function readStored(): "1" | "0" | null {
   }
 }
 
-function writeStored(value: '1' | '0' | null): void {
+function writeStored(value: "1" | "0" | null): void {
   try {
     if (value === null) localStorage.removeItem(STORAGE_KEY);
     else localStorage.setItem(STORAGE_KEY, value);
