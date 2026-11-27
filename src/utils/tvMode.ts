@@ -63,7 +63,7 @@ function readParams(): URLSearchParams {
   }
 }
 
-function readStored(): '1' | '0' | null {
+function readStored(): "1" | "0" | null {
   try {
     const v = localStorage.getItem(STORAGE_KEY);
     return v === '1' || v === '0' ? v : null;
