@@ -95,9 +95,9 @@ function resolveTvMode(params: URLSearchParams): {
   const stored = readStored();
   if (stored !== null) return { tv: stored === "1", source: "stored" };
 
-  const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
-  if (TV_UA.test(ua)) return { tv: true, source: 'ua' };
-  return { tv: false, source: 'none' };
+  const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
+  if (TV_UA.test(ua)) return { tv: true, source: "ua" };
+  return { tv: false, source: "none" };
 }
 
 const clamp = (v: number, lo: number, hi: number): number => Math.min(hi, Math.max(lo, v));
