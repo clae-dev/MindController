@@ -90,7 +90,7 @@ function resolveTvMode(params: URLSearchParams): {
     writeStored(q);
     return { tv: q === "1", source: "url" };
   }
-  if (q === 'auto') writeStored(null);
+  if (q === "auto") writeStored(null);
 
   const stored = readStored();
   if (stored !== null) return { tv: stored === '1', source: 'stored' };
