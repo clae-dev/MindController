@@ -41,8 +41,8 @@ const PRESETS: Record<"default" | "tv", Preset> = {
     captureWidth: 640,
     captureHeight: 480,
     drawOverlay: true,
-    lottie: 'play',
-    delegate: 'auto',
+    lottie: "play",
+    delegate: "auto",
   },
   // 스탠바이미2 기준 초기값 — 현장에서 HUD로 측정한 뒤 조정한다
   tv: {
