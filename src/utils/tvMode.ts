@@ -66,7 +66,7 @@ function readParams(): URLSearchParams {
 function readStored(): "1" | "0" | null {
   try {
     const v = localStorage.getItem(STORAGE_KEY);
-    return v === '1' || v === '0' ? v : null;
+    return v === "1" || v === "0" ? v : null;
   } catch {
     return null; // localStorage 불가 환경 — 자동 감지만 사용
   }
