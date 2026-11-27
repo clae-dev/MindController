@@ -81,9 +81,12 @@ function writeStored(value: "1" | "0" | null): void {
   }
 }
 
-function resolveTvMode(params: URLSearchParams): { tv: boolean; source: TvSource } {
-  const q = params.get('tv');
-  if (q === '1' || q === '0') {
+function resolveTvMode(params: URLSearchParams): {
+  tv: boolean;
+  source: TvSource;
+} {
+  const q = params.get("tv");
+  if (q === "1" || q === "0") {
     writeStored(q);
     return { tv: q === '1', source: 'url' };
   }
