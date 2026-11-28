@@ -138,7 +138,7 @@ function resolveProfile(): PerfProfile {
     tv,
     tvSource: source,
     ...preset,
-    debug: params.get('debug') === '1',
+    debug: params.get("debug") === "1",
   };
 }
 
