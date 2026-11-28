@@ -117,8 +117,8 @@ function applyOverrides(base: Preset, params: URLSearchParams): Preset {
     out.captureHeight = Number(cap[2]);
   }
 
-  const overlay = params.get('overlay');
-  if (overlay === '0' || overlay === '1') out.drawOverlay = overlay === '1';
+  const overlay = params.get("overlay");
+  if (overlay === "0" || overlay === "1") out.drawOverlay = overlay === "1";
 
   const lottie = params.get('lottie');
   if (lottie === 'still' || lottie === 'play') out.lottie = lottie;
