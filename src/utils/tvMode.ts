@@ -120,8 +120,8 @@ function applyOverrides(base: Preset, params: URLSearchParams): Preset {
   const overlay = params.get("overlay");
   if (overlay === "0" || overlay === "1") out.drawOverlay = overlay === "1";
 
-  const lottie = params.get('lottie');
-  if (lottie === 'still' || lottie === 'play') out.lottie = lottie;
+  const lottie = params.get("lottie");
+  if (lottie === "still" || lottie === "play") out.lottie = lottie;
 
   const delegate = (params.get('delegate') ?? '').toLowerCase();
   if (delegate === 'cpu') out.delegate = 'CPU';
