@@ -149,6 +149,6 @@ export const isTvMode = (): boolean => perfProfile.tv;
 // <html data-tv="1">을 토글해 CSS의 TV 모드 블록을 활성화한다 (멱등, React 마운트 전에 호출)
 export function applyTvModeToDocument(): void {
   const root = document.documentElement;
-  if (perfProfile.tv) root.dataset.tv = '1';
+  if (perfProfile.tv) root.dataset.tv = "1";
   else delete root.dataset.tv;
 }
