@@ -123,9 +123,9 @@ function applyOverrides(base: Preset, params: URLSearchParams): Preset {
   const lottie = params.get("lottie");
   if (lottie === "still" || lottie === "play") out.lottie = lottie;
 
-  const delegate = (params.get('delegate') ?? '').toLowerCase();
-  if (delegate === 'cpu') out.delegate = 'CPU';
-  else if (delegate === 'gpu' || delegate === 'auto') out.delegate = 'auto';
+  const delegate = (params.get("delegate") ?? "").toLowerCase();
+  if (delegate === "cpu") out.delegate = "CPU";
+  else if (delegate === "gpu" || delegate === "auto") out.delegate = "auto";
 
   return out;
 }
